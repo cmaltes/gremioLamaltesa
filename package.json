@@ -14,7 +14,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.6",
     "astro": "^5.18.2",
     "unist-util-visit": "^5.2.0"
   }
