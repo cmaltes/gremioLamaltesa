@@ -21,11 +21,11 @@ const sucesos = tabla('¿Qué pasa en la feria?'); // 1d8, qué pasa
 const grupos = (n: number) => Array.from({ length: Math.ceil(n / 5) }, (_, i) => Math.min(5, n - i * 5));
 const heroes = [1, 2, 3, 4, 5];
 ---
-<Base titulo={`Hoja de seguimiento · ${a.data.titulo}`} descripcion={`Hoja de seguimiento del master de ${a.data.titulo}: monedas, objetos, lucimientos, combate y sucesos de la feria.`} clase="seguimiento-pag">
+<Base titulo={`Hoja de seguimiento · ${a.data.titulo}`} descripcion={`Hoja de seguimiento del master de ${a.data.titulo}: monedas, objetos y combate.`} clase="seguimiento-pag">
   <section>
     <p class="meta no-imprimir"><a href={`/aventuras/${a.id}/`}>← {a.data.titulo}</a></p>
     <h1>Hoja de seguimiento</h1>
-    <p class="lead no-imprimir">{a.data.titulo}. Dos hojas A4 verticales para apuntar con lápiz durante la partida: monedas, objetos y quién los examinó, lucimientos usados, vidas del combate y los sucesos de la feria. Imprímela o rellénala en pantalla.</p>
+    <p class="lead no-imprimir">{a.data.titulo}. Dos hojas A4 verticales para apuntar con lápiz durante la partida: monedas, objetos y quién los examinó y vidas de los combates. Imprímela o rellénala en pantalla.</p>
     <div class="fila no-imprimir" style="margin-bottom:20px">
       <button class="boton" type="button" data-imprimir>🖨️ Imprimir o guardar en PDF</button>
       <a class="boton fantasma" href={`/aventuras/${a.id}/descargas/${a.id}-seguimiento.pdf`} download>📄 Descargar el PDF</a>
@@ -46,11 +46,13 @@ const heroes = [1, 2, 3, 4, 5];
         <tbody>{seg.objetos.map((o) => <tr class="media"><th>{o}</th><td class="ch">☐</td><td></td><td class="ch">☐</td><td></td></tr>)}</tbody>
       </table>
 
+      {lucimientos.length > 0 && <>
       <h3>✨ Lucimientos de clase usados</h3>
       <table class="seg">
         <thead><tr><th>Clase</th><th>Dónde</th><th class="ch">Intentado</th><th class="ch">Éxito</th></tr></thead>
         <tbody>{lucimientos.map((l) => <tr class="baja"><th>{l[0]}</th><td>{l[1]}</td><td class="ch">☐</td><td class="ch">☐</td></tr>)}</tbody>
       </table>
+      </>}
     </div>
 
     <div class="seg-hoja">

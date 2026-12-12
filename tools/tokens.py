@@ -26,6 +26,15 @@ TOKENS = [
     ("aerion", "Aerion", 25, ALIADO), ("fliflas", "Fliflas", 25, ALIADO),
     ("guiverno", "Guiverno", 50, ALIADO), ("oso-lechuza", "Oso Lechuza", 50, ENEMIGO),
 ]
+if SLUG == "la-ultima-farola":
+    TOKENS = [
+        ("velina", "Velina", 25, ALIADO), ("graznilda", "Graznilda", 25, ENEMIGO), ("chirra", "Chirra", 25, ENEMIGO), ("pluma", "Pluma", 25, ENEMIGO),
+        *[("candelilla", f"Candelilla {i}", 25, ENEMIGO) for i in range(1, 6)],
+        ("marinero-niebla", "Marinero 1", 25, ENEMIGO), ("marinero-niebla", "Marinero 2", 25, ENEMIGO),
+        ("marela", "Tía Marela", 25, ALIADO), ("ortiga", "Doña Ortiga", 25, ALIADO), ("bruno", "Bruno", 25, ALIADO),
+        ("lino", "Lino", 25, ALIADO), ("tomas", "Tomás", 25, ALIADO),
+        ("cirio-mayor", "Cirio Mayor", 50, ENEMIGO), ("pinzarrota", "Pinzarrota", 50, ENEMIGO),
+    ]
 FUENTE = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 fn = lambda pt: ImageFont.truetype(FUENTE, round(pt * DPI / 72))
 
@@ -81,14 +90,15 @@ def hacer_hoja(titulo, tokens, ajuste):
 NOMBRES = {"guerrero": "Guerrero", "barbaro": "Bárbaro", "explorador": "Explorador", "picaro": "Pícaro", "mago": "Mago", "clerigo": "Clérigo", "druida": "Druida", "bardo": "Bardo", "monje": "Monje", "paladin": "Paladín"}
 NOMBRES_F = {"guerrero": "Guerrera", "barbaro": "Bárbara", "explorador": "Exploradora", "picaro": "Pícara", "mago": "Maga", "clerigo": "Clériga", "druida": "Druida", "bardo": "Barda", "monje": "Monja", "paladin": "Paladina"}
 HEROES = [(RAIZ / f"public/fichas/heroes/{c}-{x}.jpg", (NOMBRES_F[c] if x == "chica" else n), 25, ALIADO) for c, n in NOMBRES.items() for x in ("chico", "chica")]
-titulo = "Tokens · La Feria del Misterio" if SLUG == "la-feria-del-misterio" else "Tokens · " + SLUG.replace("-", " ").capitalize()
+titulo = "Tokens · " + {"la-feria-del-misterio": "La Feria del Misterio", "la-ultima-farola": "La Última Farola"}.get(SLUG, SLUG)
 MALOS = [t for t in TOKENS if t[0].endswith("-malvado")]   # versiones corrompidas: hoja aparte (spoiler, solo master)
 h1 = hacer_hoja(titulo, [t for t in TOKENS if t not in MALOS], None)
-hm = hacer_hoja("Tokens · Versiones corrompidas", MALOS, None)
-hm.save(SAL / f"{SLUG}-tokens-malvados.png", dpi=(DPI, DPI), optimize=True)
-hm.save(SAL / f"{SLUG}-tokens-malvados.pdf", "PDF", resolution=DPI)
-_m = hm.copy(); _m.thumbnail((700, 990)); _m.save(SAL / f"{SLUG}-tokens-malvados-min.jpg", quality=85)
-h2 = hacer_hoja("Tokens · Héroes (chicos y chicas)", HEROES, None) if all(t[0].exists() for t in HEROES) else None
+if MALOS:
+    hm = hacer_hoja("Tokens · Versiones corrompidas", MALOS, None)
+    hm.save(SAL / f"{SLUG}-tokens-malvados.png", dpi=(DPI, DPI), optimize=True)
+    hm.save(SAL / f"{SLUG}-tokens-malvados.pdf", "PDF", resolution=DPI)
+    _m = hm.copy(); _m.thumbnail((700, 990)); _m.save(SAL / f"{SLUG}-tokens-malvados-min.jpg", quality=85)
+h2 = hacer_hoja("Tokens · Héroes (chicos y chicas)", HEROES, None) if SLUG == "la-feria-del-misterio" and all(t[0].exists() for t in HEROES) else None
 hoja = h1
 hoja.save(SAL / f"{SLUG}-tokens.png", dpi=(DPI, DPI), optimize=True)
 hoja.save(SAL / f"{SLUG}-tokens.pdf", "PDF", resolution=DPI, save_all=bool(h2), append_images=[h2] if h2 else [])

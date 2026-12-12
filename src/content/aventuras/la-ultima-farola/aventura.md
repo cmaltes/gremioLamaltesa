@@ -1,55 +1,66 @@
 ---
 titulo: La Última Farola
 subtitulo: Una luz que nadie encendió, una emisaria hecha de velos y un barco hundido que guarda un cofre.
-gancho: "La feria se ha ido, pero en lo alto de la colina sigue encendida una farola dorada… y a sus pies alguien ha dejado un círculo de velas apagadas. ¿Las encenderéis para hablar con la misteriosa Dama de los Mil Velos? Su mensajera os pondrá a prueba, y quizá os ofrezca un trabajo: viajar a un pueblo de pescadores y encontrar el cofre de un capitán entre un barco hundido lleno de arpías y una playa donde duerme algo enorme."
-resumen: Continuación de La Feria del Misterio en tres escenas. Los héroes deciden si llaman a la Dama de los Mil Velos y su emisaria los pone a prueba. En el pueblo de Puerto Salitre se equipan y reúnen pistas; luego recuperan el mapa del naufragio de la Rosa de los Vientos, vigilado por arpías, y desentierran el cofre en una playa donde duerme un cangrejo gigante.
+gancho: "La feria se ha ido, pero en lo alto de la colina sigue encendida una farola dorada… y a sus pies alguien ha dejado un círculo de velas apagadas. ¿Las encenderéis para hablar con la misteriosa Dama de los Mil Velos? Su mensajera pondrá a prueba vuestro ingenio y vuestra memoria, y quizá os ofrezca un trabajo: viajar a un pueblo de pescadores y encontrar el cofre de un capitán entre un barco hundido lleno de arpías y una playa donde duerme algo enorme."
+resumen: Continuación de La Feria del Misterio en tres sesiones. Los héroes deciden si llaman a la Dama de los Mil Velos y su emisaria los pone a prueba. En el pueblo de Puerto Salitre se equipan y reúnen pistas; luego recuperan el mapa del naufragio de la Rosa de los Vientos, vigilado por arpías, y desentierran el cofre en una playa donde duerme un cangrejo gigante.
 publico: ninos
-edad: 6-12 años
+edad: 7-10 años
 nivel: 2-3
 jugadores: 4 (3-5)
-duracion: 2 sesiones de 2-2,5 horas
+duracion: 3 sesiones de 1-2 horas
 ambientacion: La colina donde estuvo el Festival de los Mil Velos, en el Valle Verde; Puerto Salitre, un pueblo de pescadores; y en la costa, el naufragio de la Rosa de los Vientos y la Playa del Ancla Rota.
 portada: /aventuras/la-ultima-farola/portada.jpg
-etiquetas: [continuación, acertijos, pueblo, arpías, cangrejo gigante, naufragio, mazmorra, dos sesiones]
+etiquetas: [continuación, acertijos, pueblo, arpías, cangrejo gigante, naufragio, mazmorra, tres sesiones]
 estado: borrador
 fecha: 2026-12-12
 pnj:
   - nombre: Velina, la Emisaria
     rol: Mensajera de la Dama de los Mil Velos
     descripcion: Figura alta envuelta en velos que flotan sin viento. Donde debería tener la cara arde una llama tranquila. Habla con amabilidad, pero nunca dice si es buena o mala. Pone a prueba a los héroes porque no se fía de ellos.
+    imagen: /aventuras/la-ultima-farola/personajes/velina-retrato.jpg
   - nombre: La Dama de los Mil Velos
     rol: Misterio (no aparece)
     descripcion: Solo se la conoce por sus cartas y por su sello de velo dorado. Era la jefa de Silas, pero ahora ofrece trabajo a los héroes. Promete pagar, y lo que de verdad quiere está envuelto en un velo.
   - nombre: Candelillas
     rol: Enemigos · sesión 1
     descripcion: Duendecillos de cera, del tamaño de un gato, con una mecha encendida en la cabeza. Al llegar a 0 vidas se derriten y se esfuman en humo dorado.
+    imagen: /aventuras/la-ultima-farola/personajes/candelilla-retrato.jpg
   - nombre: Cirio Mayor
     rol: Enemigo · sesión 1 (solo si fallan una prueba)
     descripcion: Una vela gigante con brazos de cera blanda que gotea. Pegajoso y lento, pero duro.
+    imagen: /aventuras/la-ultima-farola/personajes/cirio-mayor-retrato.jpg
   - nombre: Tía Marela
     rol: Pescadora de Puerto Salitre · pista de los dos sitios
     descripcion: Pescadora de pelo blanco y voz de trueno. Vio hundirse la Rosa de los Vientos y sabe cuándo baja la marea.
+    imagen: /aventuras/la-ultima-farola/personajes/marela-retrato.jpg
   - nombre: Doña Ortiga
     rol: Boticaria de Puerto Salitre · pista de las arpías
     descripcion: Vende pociones y tapones de cera. Sabe qué son las arpías y cómo vencer su canto.
+    imagen: /aventuras/la-ultima-farola/personajes/ortiga-retrato.jpg
   - nombre: Bruno Yunque
     rol: Herrero de Puerto Salitre · pista del cangrejo gigante
     descripcion: Grandote y risueño. Vende armas y palancas, y conoce los puntos débiles de Pinzarrota.
+    imagen: /aventuras/la-ultima-farola/personajes/bruno-retrato.jpg
   - nombre: Lino, el grumete
     rol: Niño de Puerto Salitre · pista del tubo del mapa
     descripcion: Lo ve todo desde lo alto del muelle. Vio a la arpía jefa llevarse un tubo brillante al nido.
+    imagen: /aventuras/la-ultima-farola/personajes/lino-retrato.jpg
   - nombre: El viejo Tomás
     rol: Farero de Puerto Salitre · pista del cofre del sol
     descripcion: Amigo del difunto capitán Brisa. Sabe que el cofre se abre con el sol y que el mapa va en números.
+    imagen: /aventuras/la-ultima-farola/personajes/tomas-retrato.jpg
   - nombre: Graznilda y sus hermanas
     rol: Arpías del naufragio
     descripcion: Graznilda es la jefa y cree que canta como los ángeles (canta fatal). Sus hermanas, Chirra y Pluma, le dan siempre la razón. Les encanta todo lo que brilla. Se puede hablar con ellas o luchar.
+    imagen: /aventuras/la-ultima-farola/personajes/graznilda-retrato.jpg
   - nombre: Marineros de niebla
     rol: Enemigos del naufragio
     descripcion: Niebla con forma de marinero que sigue haciendo la guardia en el barco hundido. Al caer se deshacen en espuma. Obedecen órdenes dadas desde el timón.
+    imagen: /aventuras/la-ultima-farola/personajes/marinero-niebla-retrato.jpg
   - nombre: Pinzarrota
     rol: Cangrejo gigante de la playa
     descripcion: Un cangrejo grande como un carro, viejo y gruñón, que duerme enterrado justo encima del cofre del capitán. Le chifla el pescado seco y no soporta la luz en los ojos.
+    imagen: /aventuras/la-ultima-farola/personajes/pinzarrota-retrato.jpg
 seguimiento:
   objetos:
     - Vela-guía (regalo de Velina)
@@ -75,45 +86,177 @@ seguimiento:
     - { nombre: Marinero de niebla 2, vidas: 9 }
     - { nombre: Pinzarrota, vidas: 26 }
 pantalla:
-  - titulo: Enemigos · sesión 1
-    pagina: 6
-    emoji: 🕯️
-    cabecera: [Quién, Def., Vidas, Ataque]
-    filas:
-      - ["Candelilla (una por héroe)", "11", "5", "Chispa +3, 1d4+1. Al caer se esfuma en humo dorado"]
-      - ["Cirio Mayor (solo si fallaron una prueba)", "12", "16", "Goterón +4, 1d6+2 · Cera pegajosa (Des DC 11)"]
-    notas:
-      - "Soplar una candelilla: acción, Constitución DC 12; si lo logra, pierde 3 vidas."
-      - "Escalado: 3 jugadores, Cirio Mayor 12 vidas. 5 jugadores, Cirio Mayor 20 vidas."
-  - titulo: Enemigos · sesión 2
+  - titulo: Enemigos
     pagina: 6
     emoji: 🦀
     cabecera: [Quién, Def., Vidas, Ataque]
     filas:
-      - ["Graznilda (arpía jefa)", "11", "16", "Garras +3, 1d6+1 · Canto embelesador (Sab DC 11)"]
-      - ["Chirra y Pluma (cada una)", "11", "9", "Garras +3, 1d4+1. Huyen si cae Graznilda"]
-      - ["Marinero de niebla ×2", "10", "9", "Golpe helado +3, 1d6. Obedece órdenes del timón"]
-      - ["Pinzarrota", "15", "26", "Pinza +4, 1d8+2 · Agarre (Fue DC 12)"]
+      - ["Candelilla (1 por héroe)", "11", "5", "+3, 1d4+1"]
+      - ["Cirio Mayor (si fallan prueba)", "12", "16", "+4, 1d6+2 · Cera (Des 11)"]
+      - ["Graznilda", "11", "16", "+3, 1d6+1 · Canto (Sab 11)"]
+      - ["Chirra y Pluma (cada una)", "11", "9", "+3, 1d4+1"]
+      - ["Marinero de niebla ×2", "10", "9", "+3, 1d6"]
+      - ["Pinzarrota", "15", "26", "+4, 1d8+2 · Agarre (12)"]
     notas:
-      - "Arpías: tapones de cera contra el canto; agua o red en las alas y no vuelan. Pinzarrota: pescado seco; darle la vuelta (Fue DC 14, palanca con ventaja) y queda con Def. 10; luz en los ojos, desventaja."
-      - "Cofre: Este → Sur → Oeste → Norte (el camino del sol). Si fallan, chorro de agua salada y vuelta a empezar."
-descargas: []
+      - "Soplar candelilla: Con DC 12, pierde 3 vidas. Arpías: tapones, agua o red. Pinzarrota: pescado, darle la vuelta (Fue 14, Def. 10), luz en los ojos."
+      - "Cofre: Este → Sur → Oeste → Norte."
+mapas:
+  - titulo: La colina (la feria vacía)
+    archivo: /aventuras/la-feria-del-misterio/mapas/feria-maldita.jpg
+    miniatura: /aventuras/la-feria-del-misterio/mapas/feria-maldita-min.jpg
+    casillas: "34 × 16"
+    tamano: "85 × 40 cm"
+    a4: { archivo: /aventuras/la-feria-del-misterio/mapas/feria-maldita-A4.pdf, hojas: 12 }
+    a3: { archivo: /aventuras/la-feria-del-misterio/mapas/feria-maldita-A3.pdf, hojas: 4 }
+    nota: Escena 1. Es el mapa de la feria maldita; el barco usa el mapa del kit de inicio
+  - titulo: La Playa del Ancla Rota
+    archivo: /aventuras/la-ultima-farola/mapas/playa.jpg
+    miniatura: /aventuras/la-ultima-farola/mapas/playa-min.jpg
+    casillas: "16 × 11"
+    tamano: "40 × 27,5 cm"
+    a4: { archivo: /aventuras/la-ultima-farola/mapas/playa-A4.pdf, hojas: 3 }
+    a3: { archivo: /aventuras/la-ultima-farola/mapas/playa-A3.pdf, hojas: 1 }
+    nota: Escena 3B. Para el puzle del cofre y el combate con Pinzarrota
+  - titulo: La playa · solución (solo master)
+    archivo: /aventuras/la-ultima-farola/mapas/playa-solucion.jpg
+    nota: Dónde está enterrado el cofre
+ilustraciones:
+  - titulo: La última farola
+    archivo: /aventuras/la-ultima-farola/img/colina.jpg
+    miniatura: /aventuras/la-ultima-farola/img/colina-min.jpg
+    nota: Escena 1
+  - titulo: Puerto Salitre
+    archivo: /aventuras/la-ultima-farola/img/puerto.jpg
+    miniatura: /aventuras/la-ultima-farola/img/puerto-min.jpg
+    nota: Escena 2
+  - titulo: La Rosa de los Vientos
+    archivo: /aventuras/la-ultima-farola/img/naufragio.jpg
+    miniatura: /aventuras/la-ultima-farola/img/naufragio-min.jpg
+    nota: Escena 3A
+  - titulo: La Playa del Ancla Rota
+    archivo: /aventuras/la-ultima-farola/img/playa.jpg
+    miniatura: /aventuras/la-ultima-farola/img/playa-min.jpg
+    nota: Escena 3B
+musica:
+  - titulo: Fondo · La colina de noche
+    archivo: /aventuras/la-ultima-farola/musica/colina.mp3
+    escena: "🕯️ Colina"
+    bucle: true
+    cuando: "Para el círculo de velas, Velina y las pruebas: cajita de música, búhos y grillos. 5 min en bucle, sin corte."
+  - titulo: Fondo · Las candelillas
+    archivo: /aventuras/la-ultima-farola/musica/velas.mp3
+    escena: "🔥 Candelillas"
+    bucle: true
+    cuando: "Para el combate de la sesión 1: saltarina y traviesa, con risitas. 5 min en bucle, sin corte."
+  - titulo: Fondo · Puerto Salitre
+    archivo: /aventuras/la-ultima-farola/musica/puerto.mp3
+    escena: "⚓ Puerto"
+    bucle: true
+    cuando: "Para el pueblo: vals de acordeón, olas y gaviotas. 5 min en bucle, sin corte."
+  - titulo: Fondo · El naufragio
+    archivo: /aventuras/la-ultima-farola/musica/barco.mp3
+    escena: "🚢 Barco"
+    bucle: true
+    cuando: "Para la Rosa de los Vientos: la madera que cruje y el mar. 5 min en bucle, sin corte."
+  - titulo: Fondo · La playa
+    archivo: /aventuras/la-ultima-farola/musica/playa.mp3
+    escena: "🏖️ Playa"
+    bucle: true
+    cuando: "Para el puzle del cofre y la vuelta a casa. 5 min en bucle, sin corte."
+  - titulo: Fondo · Pinzarrota despierta
+    archivo: /aventuras/la-ultima-farola/musica/cangrejo.mp3
+    escena: "🦀 Cangrejo"
+    bucle: true
+    cuando: "Para el cangrejo gigante (o las arpías, si hay pelea). 5 min en bucle, sin corte."
+miniaturas:
+  - titulo: Hoja de tokens (25 y 50 mm)
+    archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-tokens.png
+    miniatura: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-tokens-min.jpg
+    nota: Todos los personajes y enemigos. PNG a 300 ppp
+  - titulo: Muñecos de papel · pequeños y medianos
+    archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-munecos-1.png
+    miniatura: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-munecos-min.jpg
+    nota: Peana de 1 casilla. PNG a 300 ppp
+  - titulo: Muñecos de papel · Puerto Salitre
+    archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-munecos-2.png
+    nota: La gente del pueblo (peana de 1 casilla)
+  - titulo: Muñecos de papel · grandes
+    archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-munecos-3.png
+    nota: Cirio Mayor y Pinzarrota (peana de 2 casillas)
+descargas:
+  - titulo: Hoja de seguimiento del master
+    archivo: /aventuras/la-ultima-farola/descargas/la-ultima-farola-seguimiento.pdf
+    tipo: pdf
+    descripcion: "Vidas de los enemigos, objetos y monedas, para apuntar a lápiz."
+  - titulo: Carta de la Dama
+    archivo: /aventuras/la-ultima-farola/material/la-ultima-farola-carta-dama.pdf
+    tipo: pdf
+    descripcion: "1 hoja A4: sobre y carta que aparecen en la cera al final de la sesión 1."
+  - titulo: Velas del juego de memoria
+    archivo: /aventuras/la-ultima-farola/material/la-ultima-farola-velas-memoria.pdf
+    tipo: pdf
+    descripcion: "1 hoja A4 con las velas roja, azul, verde y amarilla."
+  - titulo: Lista de precios de las tiendas
+    archivo: /aventuras/la-ultima-farola/material/la-ultima-farola-precios.pdf
+    tipo: pdf
+    descripcion: "1 hoja A4 para la mesa."
+  - titulo: Tarjetas de pistas (solo master)
+    archivo: /aventuras/la-ultima-farola/material/la-ultima-farola-pistas.pdf
+    tipo: pdf
+    descripcion: "Spoiler. Pistas, puntos débiles y secretos en tarjetas separadas."
+  - titulo: Mapa del capitán (solo master)
+    archivo: /aventuras/la-ultima-farola/material/la-ultima-farola-mapa-capitan.pdf
+    tipo: pdf
+    descripcion: "Spoiler. El mapa con el poema, la rosa de los soles y los mensajes en clave. Se entrega al conseguir el tubo."
+  - titulo: Cartas de objeto (solo master)
+    archivo: /aventuras/la-ultima-farola/material/la-ultima-farola-cartas-objeto.pdf
+    tipo: pdf
+    descripcion: "Spoiler. 4 cartas por hoja a doble cara: regalos, compras, diario, brújula y paquete del velo."
+  - titulo: Muñecos de papel de pie
+    archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-munecos.pdf
+    tipo: pdf
+    descripcion: "Personajes y enemigos, por delante y por detrás. Imprime al 100 %."
+  - titulo: Tokens redondos
+    archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-tokens.pdf
+    tipo: pdf
+    descripcion: "Personajes y enemigos. Imprime al 100 %."
+  - titulo: Pantalla del master
+    archivo: /aventuras/la-ultima-farola/descargas/la-ultima-farola-pantalla-master.pdf
+    tipo: pdf
+    descripcion: "6 hojas A4 verticales con letra grande."
+  - titulo: Fichas de héroe · chico
+    archivo: /descargas/fichas-de-heroe-chico.pdf
+    tipo: pdf
+    descripcion: Las 10 fichas con retrato de chico.
+  - titulo: Fichas de héroe · chica
+    archivo: /descargas/fichas-de-heroe-chica.pdf
+    tipo: pdf
+    descripcion: Las 10 fichas con retrato de chica.
+  - titulo: Fichas de héroe · para dibujar
+    archivo: /descargas/fichas-de-heroe-dibujo.pdf
+    tipo: pdf
+    descripcion: Con un cuadro vacío para dibujar al héroe.
+  - titulo: Guion completo
+    archivo: /aventuras/la-ultima-farola/descargas/la-ultima-farola-guion.pdf
+    tipo: pdf
+    descripcion: "Para imprimir o leer sin conexión."
 ---
 
 ## 1. Configuración de la aventura
 
 - **Es la continuación de La Feria del Misterio.** Empieza justo donde terminó: la carta del lodo de Silas y la última farola que se encendió sola.
-- **Nivel de los personajes:** 2. Suben a nivel 3 al abrir el cofre del naufragio (final de la sesión 2).
+- **Nivel de los personajes:** 2. Suben a nivel 3 al abrir el cofre (final de la sesión 3).
 - **Botín de La Feria del Misterio:** los héroes conservan su oro y sus objetos. La **Espada Larga +1** y el **Arco Largo +1** suman 1 al golpear y 1 al daño; quien empuñe el **Hacha de Mano de Defensa** tiene +1 a la Defensa. Las pociones curan 5 vidas, como la de la ficha.
 - **Número de jugadores:** 4 (escalado para 3 y 5 en cada combate).
-- **Duración:** tres escenas en dos sesiones de 2-2,5 horas.
+- **Duración:** tres sesiones de 1-2 horas. Edad pensada: 7 a 10 años.
   - **Escena 1 · La feria (sesión 1):** las velas, la Emisaria, sus pruebas y la carta que los manda a Puerto Salitre.
   - **Escena 2 · Puerto Salitre (sesión 2):** comprar provisiones y pociones, mejorar sus armas en la herrería y recorrer el pueblo todos juntos hablando con su gente, que les da las pistas: los dos sitios, qué son las arpías y el cangrejo gigante y sus puntos débiles.
-  - **Escena 3 · El naufragio y la playa (sesión 2):** en el barco, las arpías guardan el mapa con el enigma; en la playa, el cangrejo gigante duerme encima del cofre.
+  - **Escena 3A · El naufragio (sesión 2):** en el barco, las arpías guardan el mapa con el enigma.
+  - **Escena 3B · La playa y la decisión (sesión 3):** el cangrejo gigante duerme encima del cofre y, al volver, espera la farola.
 - **Mapas:** para la escena 1 sirve el mapa **La feria maldita** de La Feria del Misterio (la feria vacía). Para el barco, el **mapa del naufragio del kit de inicio** (*Los dragones de la isla de la Tormenta*), con las zonas **C1 a C9** tal como vienen marcadas. El pueblo y la playa basta con dibujarlos en un folio.
 
 > [!DM]
-> **La aventura en un minuto.** En la colina donde estuvo la feria queda una farola encendida y un círculo de velas apagadas para llamar a la Dama de los Mil Velos. Los héroes deciden si las encienden. A medianoche llega Velina, su emisaria. No se fía de ellos («no sois Silas») y los pone a prueba: tres acertijos, un reto de destreza para cada héroe y, al final, una pelea contra duendes de cera. Si fallan una prueba, Velina desaparece y los deja con la pelea. En los restos de cera aparece una carta de la Dama: si recuperan el cofre del capitán de la Rosa de los Vientos, el oro será para ellos, y deben ir a Puerto Salitre. En el pueblo de pescadores compran lo que necesiten y recorren el pueblo juntos hablando con su gente, que les da las pistas: el barco y la playa, qué son las arpías y el cangrejo gigante y cómo vencerlos, dónde está el mapa y cómo se abre el cofre. En el naufragio, las arpías guardan el mapa del capitán (con un poema y mensajes en clave). En la playa, siguiendo las señales, encuentran el cofre enterrado debajo del cangrejo gigante Pinzarrota. Dentro está su paga… y un espejo envuelto en un velo que la Dama quiere para ella.
+> **La aventura en un minuto.** En la colina donde estuvo la feria queda una farola encendida y un círculo de velas apagadas para llamar a la Dama de los Mil Velos. Los héroes deciden si las encienden. A medianoche llega Velina, su emisaria. No se fía de ellos («no sois Silas») y los pone a prueba: tres acertijos, un juego de memoria con velas y, al final, una pelea contra duendes de cera. Si fallan una prueba, Velina desaparece y los deja con la pelea. En los restos de cera aparece una carta de la Dama: si recuperan el cofre del capitán de la Rosa de los Vientos, el oro será para ellos, y deben ir a Puerto Salitre. En el pueblo de pescadores compran lo que necesiten y recorren el pueblo juntos hablando con su gente, que les da las pistas: el barco y la playa, qué son las arpías y el cangrejo gigante y cómo vencerlos, dónde está el mapa y cómo se abre el cofre. En el naufragio, las arpías guardan el mapa del capitán (con un poema y mensajes en clave). En la playa, siguiendo las señales, encuentran el cofre enterrado debajo del cangrejo gigante Pinzarrota. Dentro está su paga… y un espejo envuelto en un velo que la Dama quiere para ella.
 
 > [!DM]
 > **Que nunca quede claro si la Dama es buena o mala.** Velina es amable pero inquietante; paga lo que promete, pero no explica nada. Si los niños preguntan «¿es buena?», responde siempre con otra pregunta o con un enigma. La decisión final (entregar o no el espejo) es el gancho de la próxima aventura.
@@ -178,7 +321,7 @@ Velina aparece **dentro del círculo** y no puede salir mientras ardan las velas
 Los héroes vuelven a decidir:
 
 - **Abren la farola:** Velina sale, crece hasta su tamaño normal y queda **libre, sin círculo que la sujete**. Es más juguetona y más inquietante: camina alrededor de los héroes mientras habla y a veces aparece a su espalda. Las pruebas son las mismas. **Recompensa:** si superan todas las pruebas, les da el **Ojo de Polilla** en vez de la Vela-guía.
-- **No la abren:** Velina hace las pruebas desde dentro del cristal (los velos dibujan en el vidrio los acertijos y los retos). No puede dar regalos a través del cristal: si superan las pruebas, solo reciben la carta. Al amanecer la farola se apaga **para siempre** y el cristal queda vacío.
+- **No la abren:** Velina hace las pruebas desde dentro del cristal (los velos dibujan en el vidrio los acertijos y las velas de colores). No puede dar regalos a través del cristal: si superan las pruebas, solo reciben la carta. Al amanecer la farola se apaga **para siempre** y el cristal queda vacío.
 
 > [!DM]
 > Todas las ramas llevan a las mismas pruebas y a la misma carta. Lo que cambia es **cómo se siente** la escena y el regalo. Si dudan mucho, que Velina diga: «Podéis iros. Pero mañana la farola seguirá aquí, y yo también».
@@ -189,7 +332,7 @@ Los héroes vuelven a decidir:
 
 ### Velina habla
 
-> «No sois Silas. Silas era torpe y vosotros… vosotros lo vencisteis. Eso os hace interesantes. Mi señora, la Dama de los Mil Velos, necesita manos que no tiemblen y cabezas que no se pierdan. Pero yo no me fío de quien no conozco. Así que os pondré a prueba. Primero, vuestras cabezas. Luego, vuestras manos. Y al final… veremos cómo os cuidáis los unos a los otros.»
+> «No sois Silas. Silas era torpe y vosotros… vosotros lo vencisteis. Eso os hace interesantes. Mi señora, la Dama de los Mil Velos, necesita manos que no tiemblen y cabezas que no se pierdan. Pero yo no me fío de quien no conozco. Así que os pondré a prueba. Primero, vuestro ingenio. Luego, vuestra memoria. Y al final… veremos cómo os cuidáis los unos a los otros.»
 
 **Respuestas para las preguntas típicas** (que nada quede claro del todo):
 
@@ -218,46 +361,46 @@ Lee cada acertijo en voz alta. El grupo puede hablarlo y tiene **dos intentos po
 
 | Acertijo | Respuesta |
 |---|---|
-| «Cuando soy joven soy alta y, cuando soy vieja, bajita. Cuanto más brillo, más pronto me acabo. ¿Qué soy?» | **Una vela** |
+| «Te sigo a todas partes sin hacer ruido. Al atardecer me hago larguísima y, a oscuras, desaparezco. ¿Qué soy?» | **La sombra** |
 | «Si me das de comer, crezco; si me das de beber, me muero. ¿Qué soy?» | **El fuego** |
-| «Cuanto más grande me hago, menos se ve. ¿Qué soy?» | **La oscuridad** |
+| «Si te asomas, me asomo; si levantas la mano, la levanto; pero si me hablas, nunca contesto. ¿Qué soy?» | **El espejo** |
 
-**Acertijo extra (para jugadores mayores, o si se atascan y quieres otra oportunidad):**
+**Acertijo extra** (para quien va sobrado, o si se atascan y quieres otra oportunidad):
 
 > «Tengo cinco velas encendidas. El viento apaga dos. ¿Cuántas velas me quedan mañana por la mañana?»
 
 **Respuesta:** **dos**, las que se apagaron. Las otras tres se han consumido por completo durante la noche. Si lo aciertan, cuenta como un acierto más.
 
 > [!PISTA]
-> Un héroe puede tirar Inteligencia **DC 10** para que el humo dorado dibuje una pista: una vela que se derrite, una hoguera con una gota de agua encima, una noche sin estrellas.
+> Un héroe puede tirar Inteligencia **DC 10** para que el humo dorado dibuje una pista: un niño y su silueta en el suelo, una hoguera con una gota de agua encima, o una niña saludando dos veces a la vez.
+
+> [!DM]
+> El acertijo del espejo es un aviso de lo que hay en el cofre. No lo comentes: si más adelante los niños lo relacionan, será su gran momento.
 
 > Si aciertan: «Buenas cabezas», dice Velina, y el humo se convierte en una lluvia de chispitas que no queman.
 
-### Segunda prueba: las manos (un reto por héroe)
+### Segunda prueba: la memoria (las velas de colores)
 
-> «Ahora quiero ver de qué es capaz cada uno de vosotros.» Velina sopla suavemente y las llamas de la farola y de las velas se inclinan como si hicieran una reverencia. «Uno por uno. Lo que mejor sabéis hacer.»
+> «Ahora quiero ver si sabéis fijaros.» Cuatro velas del círculo se levantan del suelo y flotan delante de vosotros: una roja, una azul, una verde y una amarilla. «Se encenderán en un orden. Cuando se apaguen, me lo repetís. Sin prisa… pero sin trampas.»
 
-Cada héroe hace **el reto de su clase**. Dificultad **12**. La prueba se supera si acierta **al menos la mitad del grupo** (2 de 4, 2 de 3, 3 de 5). Un héroe que no esté tirando puede **ayudar** a otro si explica cómo lo hace: el que tira lo hace con **ventaja** (cada héroe solo puede ayudar una vez).
+Usa las **cuatro velas imprimibles** (roja, azul, verde y amarilla) o cuatro objetos de colores. Tócalas una a una, despacio, diciendo «ahora brilla»; no digas el nombre del color. Después los niños la repiten **tocando las velas**, por turnos: cada héroe toca una.
 
-| Clase | Reto de Velina | Tirada |
+| Ronda | Orden | Cuántas |
 |---|---|---|
-| Guerrero | Sostener la farola, que de pronto pesa como un yunque, sin que la llama se apague | Fuerza (atletismo) |
-| Bárbaro | Aguantar sin moverse mientras los velos te rodean y te hacen cosquillas | Constitución |
-| Explorador | Encontrar la polilla de verdad entre diez polillas de humo | Sabiduría (percepción) |
-| Pícaro | Quitarle un velo a Velina sin que suene la campanilla que lleva cosida | Destreza (juego de manos) |
-| Mago | Leer las letras que arden dentro de la llama de Velina | Inteligencia (arcanos) |
-| Clérigo | Bendecir una vela para que arda azul | Sabiduría (religión) |
-| Druida | Convencer al búho de la colina de que se pose en tu brazo | Sabiduría (trato con animales) |
-| Bardo | Cantar una canción sin que se apague ninguna vela (si cantas fuerte, se apagan) | Carisma (interpretación) |
-| Monje | Caminar sobre las siete velas encendidas sin apagarlas ni quemarte | Destreza (acrobacias) |
-| Paladín | Mirar a Velina a la llama y prometer en voz alta que diréis siempre la verdad | Carisma (persuasión) |
+| 1 | Roja · Azul · Amarilla | 3 |
+| 2 | Verde · Roja · Azul · Verde | 4 |
+| 3 | Amarilla · Azul · Roja · Verde · Azul | 5 |
+
+Cada ronda tiene **dos intentos** (en el segundo vuelves a tocar el orden). La prueba se supera si aciertan **al menos dos de las tres rondas**.
 
 > [!DM]
-> Deja que cada jugador **describa** cómo lo hace antes de tirar; si la descripción es muy buena, dale ventaja. Si hay dos héroes de la misma clase, el segundo elige otro reto de la tabla.
+> Que se organicen como quieran: repartirse los colores, contar con los dedos o cantar el orden. Esa es la gracia. No dejes que lo apunten.
+>
+> **Para lucirse:** una sola vez, un héroe puede pedir ayuda a la llama con una tirada de su mejor habilidad, explicando cómo (el Explorador se fija, el Bardo lo convierte en canción…). Con **DC 12**, Velina repite el orden una vez más, sin gastar intento.
 
 **Si superan la prueba:**
 
-> Velina junta las manos y los velos se ponen en calma. «Buenas manos.» Luego se queda muy quieta, como escuchando algo que vosotros no oís. «Queda una cosa.»
+> Las cuatro velas vuelven a su sitio en el círculo. «Buenos ojos.» Luego Velina se queda muy quieta, como escuchando algo que vosotros no oís. «Queda una cosa.»
 
 ## 5. Capítulo 3: la última prueba
 
@@ -265,7 +408,7 @@ Hay pelea **siempre**. Lo que cambia es cómo empieza y lo difícil que es.
 
 ### Si han superado las dos pruebas
 
-> «La última prueba no es para vuestras cabezas ni para vuestras manos. Es para ver si os cuidáis entre vosotros.» Velina da una palmada. Las llamas de las velas saltan al suelo, crecen, y de cada una sale un duendecillo de cera con una mecha encendida en la cabeza. Os miran, sonríen… y atacan.
+> «La última prueba no es para vuestras cabezas ni para vuestros ojos. Es para ver si os cuidáis entre vosotros.» Velina da una palmada. Las llamas de las velas saltan al suelo, crecen, y de cada una sale un duendecillo de cera con una mecha encendida en la cabeza. Os miran, sonríen… y atacan.
 
 - **Enemigos:** una **candelilla por héroe**.
 - Velina se queda mirando sin intervenir (si el círculo está encendido, dentro del círculo).
@@ -279,7 +422,7 @@ Hay pelea **siempre**. Lo que cambia es cómo empieza y lo difícil que es.
 - No hay regalo de Velina, pero **la carta aparece igual** en los restos del Cirio Mayor.
 
 > [!DM]
-> Si fallan la **primera** prueba, ni siquiera llegan a hacer los retos de destreza. No pasa nada: saltaos el resto y empezad la pelea. Si quieres que los retos de clase no se pierdan, puedes usarlos **dentro** del combate: cada héroe puede intentar su reto una vez como acción, y si lo logra, una candelilla se esfuma.
+> Si fallan la **primera** prueba, ni siquiera llegan al juego de memoria. No pasa nada: empezad la pelea. Si les hace ilusión jugarlo, dentro del combate un héroe puede gastar su acción en repetir un orden de 3 velas: si acierta, una candelilla se esfuma.
 
 ### Combate: las candelillas
 
@@ -310,7 +453,7 @@ Lee la carta (o dásela impresa a un jugador para que la lea):
 
 > *A los héroes que no son Silas:*
 >
-> *Habéis demostrado tener cabeza, manos y corazón. Tengo un recado para vosotros.*
+> *Habéis demostrado tener ingenio, memoria y corazón. Tengo un recado para vosotros.*
 >
 > *Hace muchos años, un barco llamado* ***la Rosa de los Vientos*** *naufragó en la costa. Su capitán, Brisa, guardaba un cofre que me pertenece. Dentro hay oro, y el oro será vuestro: es vuestra paga. Solo quiero una cosa que encontraréis envuelta en un velo. No la destapéis. Traédmela a esta farola.*
 >
@@ -437,7 +580,7 @@ Un niño del pueblo, de la edad de los héroes más jóvenes, que lo ve todo des
 
 ---
 
-## Escena 3 · El naufragio y la playa (sesión 2)
+## Escena 3 · El naufragio y la playa (sesiones 2 y 3)
 
 > Al amanecer, el mar se ha retirado y deja ver un camino de rocas negras que lleva hasta un barco enorme, tumbado de lado, con el mástil todavía de pie. Junto a las rocas, la Playa del Ancla Rota está gris y tranquila: en la arena hay un ancla de hierro partida por la mitad, clavada como si mordiera el suelo. En lo alto del mástil del barco hay un nido enorme que brilla al sol.
 
@@ -446,9 +589,9 @@ Un niño del pueblo, de la edad de los héroes más jóvenes, que lo ve todo des
 > [!REGLA]
 > **El camino de rocas.** Cada héroe hace Destreza (acrobacias) **DC 10**. Si falla, resbala y cae al agua: 1 de daño y llega empapado. El Monje y el Explorador pueden ayudar a otro (ventaja). Con una cuerda atada entre todos, nadie se cae.
 
-### 3A · La Rosa de los Vientos
+### 3A · La Rosa de los Vientos (sesión 2)
 
-Pon el **mapa del naufragio del kit**. Las zonas son las que trae marcadas (C1 a C9).
+Pon el **mapa del naufragio del kit de inicio**. Las zonas son las que trae marcadas (C1 a C9).
 
 > El barco está cubierto de algas y percebes. La madera cruje con cada ola. Huele a sal y a pescado. Arriba, en la cofa, alguien está cantando. Muy mal.
 
@@ -586,7 +729,7 @@ Dentro del tubo de latón hay un papel enrollado: **el mapa de la playa**. Tiene
 
 | Mensaje en el mapa | Solución |
 |---|---|
-| 3-22-9-4-1-4-16 · 3-16-14 · 5-12 · 3-1-14-7-19-5-10-16 | **CUIDADO CON EL CANGREJO** |
+| 3-22-9-4-1-4-16 · 3-1-14-7-19-5-10-16 | **CUIDADO: CANGREJO** |
 | 20-9-7-22-5 · 1-12 · 20-16-12 | **SIGUE AL SOL** |
 
 > [!PISTA]
@@ -595,7 +738,18 @@ Dentro del tubo de latón hay un papel enrollado: **el mapa de la playa**. Tiene
 > [!DM]
 > «Sigue al sol» es la clave del cofre: el sol **sale** por el Este, a **mediodía** está en el Sur, se **pone** por el Oeste y luego llega la **noche** (Norte). Si leyeron el diario del capitán, lo tendrán más fácil.
 
-### 3B · La Playa del Ancla Rota
+### Fin de la sesión 2
+
+> Tenéis el mapa del capitán Brisa en las manos. El sol se esconde y la marea empieza a subir. La playa tendrá que esperar a mañana.
+
+> [!DM]
+> **Aquí termina la sesión 2.** Si les queda energía, pueden leer el poema y mirar los mensajes en clave: que se lo lleven pensado. Si no consiguieron el tubo, lo recogen del nido antes de irse.
+
+### 3B · La Playa del Ancla Rota (sesión 3)
+
+> [!DM]
+> Empieza la sesión 3 preguntando: «¿Qué teníais en las manos cuando subió la marea?». Han dormido en el pueblo: recuperan vidas y poderes, y pueden volver a comprar antes de salir.
+
 
 Dibuja la playa en un folio (o con objetos sobre la mesa): **el ancla rota**, **la roca-tortuga** y **la palmera torcida**, con el mar en un lado. Que se parezca al dibujo del mapa.
 
