@@ -107,12 +107,12 @@ descargas: []
 - **Número de jugadores:** 4 (escalado para 3 y 5 en cada combate).
 - **Duración:** tres escenas en dos sesiones de 2-2,5 horas.
   - **Escena 1 · La feria (sesión 1):** las velas, la Emisaria, sus pruebas y la carta que los manda a Puerto Salitre.
-  - **Escena 2 · Puerto Salitre (sesión 2):** comprar provisiones, pociones y armas, y hablar con la gente del pueblo, que les da las pistas a cada uno: los dos sitios, qué son las arpías y el cangrejo gigante y sus puntos débiles.
+  - **Escena 2 · Puerto Salitre (sesión 2):** comprar provisiones, pociones y armas, y recorrer el pueblo todos juntos hablando con su gente, que les da las pistas: los dos sitios, qué son las arpías y el cangrejo gigante y sus puntos débiles.
   - **Escena 3 · El naufragio y la playa (sesión 2):** en el barco, las arpías guardan el mapa con el enigma; en la playa, el cangrejo gigante duerme encima del cofre.
 - **Mapas:** para la escena 1 sirve el mapa **La feria maldita** de La Feria del Misterio (la feria vacía). Para el barco, el **mapa del naufragio del kit de inicio** (*Los dragones de la isla de la Tormenta*), con las zonas **C1 a C9** tal como vienen marcadas. El pueblo y la playa basta con dibujarlos en un folio.
 
 > [!DM]
-> **La aventura en un minuto.** En la colina donde estuvo la feria queda una farola encendida y un círculo de velas apagadas para llamar a la Dama de los Mil Velos. Los héroes deciden si las encienden. A medianoche llega Velina, su emisaria. No se fía de ellos («no sois Silas») y los pone a prueba: tres acertijos, un reto de destreza para cada héroe y, al final, una pelea contra duendes de cera. Si fallan una prueba, Velina desaparece y los deja con la pelea. En los restos de cera aparece una carta de la Dama: si recuperan el cofre del capitán de la Rosa de los Vientos, el oro será para ellos, y deben ir a Puerto Salitre. En el pueblo de pescadores compran lo que necesiten y cada héroe habla con alguien que le da una pista: el barco y la playa, qué son las arpías y el cangrejo gigante y cómo vencerlos, dónde está el mapa y cómo se abre el cofre. En el naufragio, las arpías guardan el mapa del capitán (con un poema y mensajes en clave). En la playa, siguiendo las señales, encuentran el cofre enterrado debajo del cangrejo gigante Pinzarrota. Dentro está su paga… y un espejo envuelto en un velo que la Dama quiere para ella.
+> **La aventura en un minuto.** En la colina donde estuvo la feria queda una farola encendida y un círculo de velas apagadas para llamar a la Dama de los Mil Velos. Los héroes deciden si las encienden. A medianoche llega Velina, su emisaria. No se fía de ellos («no sois Silas») y los pone a prueba: tres acertijos, un reto de destreza para cada héroe y, al final, una pelea contra duendes de cera. Si fallan una prueba, Velina desaparece y los deja con la pelea. En los restos de cera aparece una carta de la Dama: si recuperan el cofre del capitán de la Rosa de los Vientos, el oro será para ellos, y deben ir a Puerto Salitre. En el pueblo de pescadores compran lo que necesiten y recorren el pueblo juntos hablando con su gente, que les da las pistas: el barco y la playa, qué son las arpías y el cangrejo gigante y cómo vencerlos, dónde está el mapa y cómo se abre el cofre. En el naufragio, las arpías guardan el mapa del capitán (con un poema y mensajes en clave). En la playa, siguiendo las señales, encuentran el cofre enterrado debajo del cangrejo gigante Pinzarrota. Dentro está su paga… y un espejo envuelto en un velo que la Dama quiere para ella.
 
 > [!DM]
 > **Que nunca quede claro si la Dama es buena o mala.** Velina es amable pero inquietante; paga lo que promete, pero no explica nada. Si los niños preguntan «¿es buena?», responde siempre con otra pregunta o con un enigma. La decisión final (entregar o no el espejo) es el gancho de la próxima aventura.
@@ -332,7 +332,7 @@ Lee la carta (o dásela impresa a un jugador para que la lea):
 > Después de un día entero bajando junto al río, el aire empieza a oler a sal. Al atardecer llegáis a Puerto Salitre: casitas blancas con las puertas azules, redes tendidas como si fueran ropa, barcas pintadas de colores tumbadas en la arena y un muelle de madera donde las gaviotas se pelean por las cabezas de las sardinas. En la plaza hay una tienda con la puerta abierta, una herrería que suena «clin, clan» y una casita con un cartel con forma de frasco. Al final del muelle, una mujer de pelo blanco grita a las gaviotas como si fueran sus nietas.
 
 > [!DM]
-> Esta escena tiene dos partes: **comprar** y **preguntar**. Deja que se separen y vayan cada uno a donde quiera. Los niños disfrutan mucho de gastar su tesoro: dales tiempo.
+> Esta escena tiene dos partes: **comprar** y **preguntar**. El grupo va **siempre junto**: recorren el pueblo de sitio en sitio, compran y preguntan a la vez. Los niños disfrutan mucho de gastar su tesoro: dales tiempo.
 
 ### Comprar
 
@@ -376,10 +376,10 @@ Los héroes traen el oro de La Feria del Misterio. Precios en piezas de oro (PO)
 
 ### Preguntar: las pistas personales
 
-Cada héroe elige **con quién habla** del pueblo. Cada persona del pueblo le cuenta **a ese héroe** lo que sabe. Si puedes, dale la pista en una tarjeta solo a ese jugador: así tendrán que **contárselo a los demás** con sus propias palabras.
+Los héroes van **juntos** a ver a cada persona del pueblo (las tres primeras están en las tiendas y en el muelle; a Lino y a Tomás los encuentran por el camino o si preguntan). En cada visita, **un héroe distinto lleva la voz cantante**: hace las preguntas y, si hace falta, la tirada. Así todos tienen su momento. Al terminar cada conversación, dale a ese jugador la tarjeta con la pista para que el grupo la tenga en la mesa.
 
 > [!DM]
-> Si un héroe se lo gana bien (le invita a algo, le ayuda, le hace reír o tira Carisma (persuasión) **DC 10**), cuéntale también el **secreto** de esa persona. Si hay menos de 5 jugadores, el que acabe primero puede hablar con una segunda persona.
+> Si un héroe se lo gana bien (le invita a algo, le ayuda, le hace reír o tira Carisma (persuasión) **DC 10**), cuéntale también el **secreto** de esa persona. Si hay menos de 5 jugadores, algún héroe lleva la voz cantante dos veces.
 
 #### Tía Marela, la pescadora · los dos sitios
 
