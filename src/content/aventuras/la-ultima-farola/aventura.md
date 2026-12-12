@@ -1,16 +1,16 @@
 ---
 titulo: La Última Farola
 subtitulo: Una luz que nadie encendió, una emisaria hecha de velos y un barco hundido que guarda un cofre.
-gancho: "La feria se ha ido, pero en lo alto de la colina sigue encendida una farola dorada… y a sus pies alguien ha dejado un círculo de velas apagadas. ¿Las encenderéis para hablar con la misteriosa Dama de los Mil Velos? Su mensajera os pondrá a prueba, y quizá os ofrezca un trabajo: encontrar un cofre en un naufragio vigilado por arpías."
-resumen: Continuación de La Feria del Misterio en dos sesiones. Los héroes deciden si llaman a la Dama de los Mil Velos; su emisaria los pone a prueba con acertijos, retos y un combate, y les encarga recuperar un cofre del naufragio de la Rosa de los Vientos.
+gancho: "La feria se ha ido, pero en lo alto de la colina sigue encendida una farola dorada… y a sus pies alguien ha dejado un círculo de velas apagadas. ¿Las encenderéis para hablar con la misteriosa Dama de los Mil Velos? Su mensajera os pondrá a prueba, y quizá os ofrezca un trabajo: viajar a un pueblo de pescadores y encontrar el cofre de un capitán entre un barco hundido lleno de arpías y una playa donde duerme algo enorme."
+resumen: Continuación de La Feria del Misterio en tres escenas. Los héroes deciden si llaman a la Dama de los Mil Velos y su emisaria los pone a prueba. En el pueblo de Puerto Salitre se equipan y reúnen pistas; luego recuperan el mapa del naufragio de la Rosa de los Vientos, vigilado por arpías, y desentierran el cofre en una playa donde duerme un cangrejo gigante.
 publico: ninos
 edad: 6-12 años
 nivel: 2-3
 jugadores: 4 (3-5)
 duracion: 2 sesiones de 2-2,5 horas
-ambientacion: La colina donde estuvo el Festival de los Mil Velos, en el Valle Verde, y la Playa del Ancla Rota, en la costa, con el naufragio de la Rosa de los Vientos.
+ambientacion: La colina donde estuvo el Festival de los Mil Velos, en el Valle Verde; Puerto Salitre, un pueblo de pescadores; y en la costa, el naufragio de la Rosa de los Vientos y la Playa del Ancla Rota.
 portada: /aventuras/la-ultima-farola/portada.jpg
-etiquetas: [continuación, acertijos, arpías, naufragio, mazmorra, dos sesiones]
+etiquetas: [continuación, acertijos, pueblo, arpías, cangrejo gigante, naufragio, mazmorra, dos sesiones]
 estado: borrador
 fecha: 2026-12-12
 pnj:
@@ -27,24 +27,39 @@ pnj:
     rol: Enemigo · sesión 1 (solo si fallan una prueba)
     descripcion: Una vela gigante con brazos de cera blanda que gotea. Pegajoso y lento, pero duro.
   - nombre: Tía Marela
-    rol: Pescadora del pueblo de la costa
-    descripcion: Pescadora de pelo blanco y voz de trueno. Conoce todas las playas y sabe cuándo baja la marea.
+    rol: Pescadora de Puerto Salitre · pista de los dos sitios
+    descripcion: Pescadora de pelo blanco y voz de trueno. Vio hundirse la Rosa de los Vientos y sabe cuándo baja la marea.
+  - nombre: Doña Ortiga
+    rol: Boticaria de Puerto Salitre · pista de las arpías
+    descripcion: Vende pociones y tapones de cera. Sabe qué son las arpías y cómo vencer su canto.
+  - nombre: Bruno Yunque
+    rol: Herrero de Puerto Salitre · pista del cangrejo gigante
+    descripcion: Grandote y risueño. Vende armas y palancas, y conoce los puntos débiles de Pinzarrota.
+  - nombre: Lino, el grumete
+    rol: Niño de Puerto Salitre · pista del tubo del mapa
+    descripcion: Lo ve todo desde lo alto del muelle. Vio a la arpía jefa llevarse un tubo brillante al nido.
+  - nombre: El viejo Tomás
+    rol: Farero de Puerto Salitre · pista del cofre del sol
+    descripcion: Amigo del difunto capitán Brisa. Sabe que el cofre se abre con el sol y que el mapa va en números.
   - nombre: Graznilda y sus hermanas
-    rol: Arpías de la Playa del Ancla Rota
+    rol: Arpías del naufragio
     descripcion: Graznilda es la jefa y cree que canta como los ángeles (canta fatal). Sus hermanas, Chirra y Pluma, le dan siempre la razón. Les encanta todo lo que brilla. Se puede hablar con ellas o luchar.
   - nombre: Marineros de niebla
     rol: Enemigos del naufragio
     descripcion: Niebla con forma de marinero que sigue haciendo la guardia en el barco hundido. Al caer se deshacen en espuma. Obedecen órdenes dadas desde el timón.
   - nombre: Pinzarrota
-    rol: Guardián del cofre (bodega)
-    descripcion: Un cangrejo enorme, viejo y gruñón, que duerme encima del cofre del capitán. Le chifla el pescado seco.
+    rol: Cangrejo gigante de la playa
+    descripcion: Un cangrejo grande como un carro, viejo y gruñón, que duerme enterrado justo encima del cofre del capitán. Le chifla el pescado seco y no soporta la luz en los ojos.
 seguimiento:
   objetos:
     - Vela-guía (regalo de Velina)
     - Carta de la Dama (misión)
-    - Mapa del naufragio (botella)
+    - Tapones de cera
+    - Pescado seco
+    - Red de pesca
+    - Palanca de hierro
+    - Tubo con el mapa del capitán
     - Diario del capitán
-    - Pescado seco (cocina)
     - Brújula de la Rosa
     - Espejo envuelto en velo
   enemigos:
@@ -56,8 +71,6 @@ seguimiento:
     - { nombre: Graznilda, vidas: 16 }
     - { nombre: Chirra, vidas: 9 }
     - { nombre: Pluma, vidas: 9 }
-    - { nombre: Cangrejo gigante 1, vidas: 8 }
-    - { nombre: Cangrejo gigante 2, vidas: 8 }
     - { nombre: Marinero de niebla 1, vidas: 9 }
     - { nombre: Marinero de niebla 2, vidas: 9 }
     - { nombre: Pinzarrota, vidas: 26 }
@@ -79,11 +92,10 @@ pantalla:
     filas:
       - ["Graznilda (arpía jefa)", "11", "16", "Garras +3, 1d6+1 · Canto embelesador (Sab DC 11)"]
       - ["Chirra y Pluma (cada una)", "11", "9", "Garras +3, 1d4+1. Huyen si cae Graznilda"]
-      - ["Cangrejo gigante ×2", "15", "8", "Pinza +3, 1d6+1"]
       - ["Marinero de niebla ×2", "10", "9", "Golpe helado +3, 1d6. Obedece órdenes del timón"]
       - ["Pinzarrota", "15", "26", "Pinza +4, 1d8+2 · Agarre (Fue DC 12)"]
     notas:
-      - "Pinzarrota se calma con el pescado seco de la cocina (C5) o con Sabiduría (trato con animales) DC 13."
+      - "Arpías: tapones de cera contra el canto; agua o red en las alas y no vuelan. Pinzarrota: pescado seco; darle la vuelta (Fue DC 14, palanca con ventaja) y queda con Def. 10; luz en los ojos, desventaja."
       - "Cofre: Este → Sur → Oeste → Norte (el camino del sol). Si fallan, chorro de agua salada y vuelta a empezar."
 descargas: []
 ---
@@ -93,13 +105,14 @@ descargas: []
 - **Es la continuación de La Feria del Misterio.** Empieza justo donde terminó: la carta del lodo de Silas y la última farola que se encendió sola.
 - **Nivel de los personajes:** 2. Suben a nivel 3 al abrir el cofre del naufragio (final de la sesión 2).
 - **Número de jugadores:** 4 (escalado para 3 y 5 en cada combate).
-- **Duración:** dos sesiones de 2-2,5 horas.
-  - **Sesión 1, «La Última Farola»:** las velas, la Emisaria, sus pruebas y la carta con la misión.
-  - **Sesión 2, «El naufragio de la Rosa de los Vientos»:** el acertijo de la carta, la playa con las arpías, el mapa enterrado y el barco hundido.
-- **Mapas:** para la sesión 1 sirve el mapa **La feria maldita** de La Feria del Misterio (la feria vacía). Para la sesión 2, el **mapa del naufragio del kit de inicio** (*Los dragones de la isla de la Tormenta*), con las zonas **C1 a C9** tal como vienen marcadas. La playa basta con dibujarla en un folio (ver «Las señales de la playa»).
+- **Duración:** tres escenas en dos sesiones de 2-2,5 horas.
+  - **Escena 1 · La feria (sesión 1):** las velas, la Emisaria, sus pruebas y la carta que los manda a Puerto Salitre.
+  - **Escena 2 · Puerto Salitre (sesión 2):** comprar provisiones, pociones y armas, y hablar con la gente del pueblo, que les da las pistas a cada uno: los dos sitios, qué son las arpías y el cangrejo gigante y sus puntos débiles.
+  - **Escena 3 · El naufragio y la playa (sesión 2):** en el barco, las arpías guardan el mapa con el enigma; en la playa, el cangrejo gigante duerme encima del cofre.
+- **Mapas:** para la escena 1 sirve el mapa **La feria maldita** de La Feria del Misterio (la feria vacía). Para el barco, el **mapa del naufragio del kit de inicio** (*Los dragones de la isla de la Tormenta*), con las zonas **C1 a C9** tal como vienen marcadas. El pueblo y la playa basta con dibujarlos en un folio.
 
 > [!DM]
-> **La aventura en un minuto.** En la colina donde estuvo la feria queda una farola encendida y un círculo de velas apagadas para llamar a la Dama de los Mil Velos. Los héroes deciden si las encienden. A medianoche llega Velina, su emisaria. No se fía de ellos («no sois Silas») y los pone a prueba: tres acertijos, un reto de destreza para cada héroe y, al final, una pelea contra duendes de cera. Si fallan una prueba, Velina desaparece y los deja con la pelea. En los restos de cera aparece una carta de la Dama: si recuperan su cofre del naufragio de la Rosa de los Vientos, el oro será para ellos. En la sesión 2 descifran la carta (el escondite está en la Playa del Ancla Rota), hablan o pelean con unas arpías presumidas, buscan las señales de la playa para desenterrar el mapa del naufragio, lo descifran y exploran el barco hasta abrir el cofre del capitán. Dentro está su paga… y un espejo envuelto en un velo que la Dama quiere para ella.
+> **La aventura en un minuto.** En la colina donde estuvo la feria queda una farola encendida y un círculo de velas apagadas para llamar a la Dama de los Mil Velos. Los héroes deciden si las encienden. A medianoche llega Velina, su emisaria. No se fía de ellos («no sois Silas») y los pone a prueba: tres acertijos, un reto de destreza para cada héroe y, al final, una pelea contra duendes de cera. Si fallan una prueba, Velina desaparece y los deja con la pelea. En los restos de cera aparece una carta de la Dama: si recuperan el cofre del capitán de la Rosa de los Vientos, el oro será para ellos, y deben ir a Puerto Salitre. En el pueblo de pescadores compran lo que necesiten y cada héroe habla con alguien que le da una pista: el barco y la playa, qué son las arpías y el cangrejo gigante y cómo vencerlos, dónde está el mapa y cómo se abre el cofre. En el naufragio, las arpías guardan el mapa del capitán (con un poema y mensajes en clave). En la playa, siguiendo las señales, encuentran el cofre enterrado debajo del cangrejo gigante Pinzarrota. Dentro está su paga… y un espejo envuelto en un velo que la Dama quiere para ella.
 
 > [!DM]
 > **Que nunca quede claro si la Dama es buena o mala.** Velina es amable pero inquietante; paga lo que promete, pero no explica nada. Si los niños preguntan «¿es buena?», responde siempre con otra pregunta o con un enigma. La decisión final (entregar o no el espejo) es el gancho de la próxima aventura.
@@ -110,13 +123,13 @@ descargas: []
 |---|---|---|---|
 | Velina, la Emisaria | Mensajera de la Dama | Saber si los héroes son de fiar y darles la misión | Voz suave y lenta. Nunca contesta del todo. Le gusta la gente que pregunta antes de actuar |
 | La Dama de los Mil Velos | Misterio | El espejo envuelto en un velo que está en el cofre | Solo por carta. Frases cortas, elegantes, un poco frías |
-| Tía Marela | Pescadora | Que nadie se meta en el barco con la marea alta | A gritos, con refranes de mar |
+| Gente de Puerto Salitre | Pistas (escena 2) | Ayudar a los forasteros… y que les cuenten la aventura | Cada uno tiene su manera de hablar: ver «Preguntar: las pistas personales» |
 | Graznilda | Arpía jefa | Que alguien admire su canto y cosas que brillen | Muy presumida y teatral. Se ofende enseguida y se le pasa enseguida |
-| Pinzarrota | Cangrejo gigante | Dormir y comer pescado seco | Solo hace ruidos: «clac, clac» |
+| Pinzarrota | Cangrejo gigante de la playa | Dormir encima del cofre y comer pescado seco | Solo hace ruidos: «clac, clac» |
 
 ---
 
-## Sesión 1 · La Última Farola
+## Escena 1 · La feria: la Última Farola (sesión 1)
 
 ## 3. Capítulo 1: el círculo de velas
 
@@ -298,100 +311,185 @@ Lee la carta (o dásela impresa a un jugador para que la lea):
 >
 > *Habéis demostrado tener cabeza, manos y corazón. Tengo un recado para vosotros.*
 >
-> *Hace muchos años, un barco llamado* ***la Rosa de los Vientos*** *se hundió con un cofre que me pertenece. Dentro hay oro, y el oro será vuestro: es vuestra paga. Solo quiero una cosa que encontraréis envuelta en un velo. No la destapéis. Traédmela a esta farola.*
+> *Hace muchos años, un barco llamado* ***la Rosa de los Vientos*** *naufragó en la costa. Su capitán, Brisa, guardaba un cofre que me pertenece. Dentro hay oro, y el oro será vuestro: es vuestra paga. Solo quiero una cosa que encontraréis envuelta en un velo. No la destapéis. Traédmela a esta farola.*
 >
-> *El mapa del barco está escondido. Para saber dónde, leed bien esto:*
->
-> **A**ncla rota que muerde la arena,\
-> **N**ariz de tortuga que mira la luna llena,\
-> **C**amina del ancla a la tortuga sin parar,\
-> **L**uego, desde la palmera, camina hacia el mar,\
-> **A**llí donde se crucen, cava, y me vas a encontrar.
+> *Bajad por el río hasta el mar, a* ***Puerto Salitre****, el pueblo de los pescadores. Allí encontraréis lo que os haga falta para el viaje. Preguntad por la Rosa de los Vientos: la gente del mar lo recuerda todo.*
 >
 > *— La Dama de los Mil Velos*
 
 > [!DM]
-> No expliques el poema. Si preguntan qué hacer, di que es tarde y que lo pueden pensar con calma en la próxima sesión. **Aquí termina la sesión 1.** Pregunta qué les ha parecido Velina: ¿se fían de ella? Apunta lo que digan, te servirá para el final.
+> Si preguntan cuánto se tarda, Puerto Salitre está a un día de camino, bajando por el río. **Aquí termina la sesión 1.** Pregunta qué les ha parecido Velina: ¿se fían de ella? Apunta lo que digan, te servirá para el final.
 
 ---
 
-## Sesión 2 · El naufragio de la Rosa de los Vientos
-
-## 6. Capítulo 4: ¿adónde vamos?
+## Escena 2 · Puerto Salitre (sesión 2)
 
 > [!DM]
-> Empieza recordando la sesión anterior con una pregunta a cada jugador: «¿Qué es lo que más te acuerdas de Velina?». Luego relee el poema de la carta.
+> Empieza la sesión 2 recordando la anterior con una pregunta a cada jugador: «¿Qué es lo que más te acuerdas de Velina?». Luego relee la carta.
 
-### Descifrar el poema
+### Llegada al pueblo
 
-El poema tiene **dos secretos**:
-
-1. **Adónde ir.** Las letras grandes del principio de cada línea forman la palabra **ANCLA**.
-2. **Dónde cavar.** Las líneas dicen cómo encontrar el escondite cuando estén en la playa (ver «Las señales de la playa»).
-
-> [!PISTA]
-> Si no ven lo de las letras: Inteligencia (investigación) **DC 10**. «Las primeras letras son más grandes y más negras que las demás… como si estuvieran escritas dos veces.» Si sigue sin salir, que la letra A brille un momento con luz dorada.
-
-Con la palabra ANCLA no basta: tienen que preguntar dónde hay un ancla. En el pueblo les dicen que pregunten en la costa, a medio día de camino, a la **Tía Marela**.
-
-### La Tía Marela
-
-> En el pueblo de la costa huele a sal y a sardinas. En el muelle, una mujer de pelo blanco remienda una red y grita a las gaviotas como si fueran sus nietas. «¿Un ancla? ¡Hay anclas a montones, criaturas! Pero un ancla que *muerde la arena*… esa es la **Playa del Ancla Rota**. Al lado de las rocas donde se hundió la Rosa de los Vientos. Nadie va por allí. Primero, porque hay **arpías**. Y segundo, porque hay **arpías**. ¿Lo he dicho dos veces? Pues imagínate.»
-
-La Tía Marela les cuenta, si preguntan:
-
-- **La marea.** «El barco está en las rocas. Con la marea baja se llega andando, saltando de piedra en piedra. Con la marea alta, ni lo intentéis.» Les dice que la marea baja empieza **mañana al amanecer**.
-- **Las arpías.** «Cantan horrible, pero cuando cantan te dan ganas de ir hacia ellas. Les gusta todo lo que brilla. Y que les digas que cantan bien, aunque sea mentira.»
-- **El barco.** «La Rosa de los Vientos. Dicen que el capitán guardaba un cofre que solo se abría con el sol. Tonterías de marineros.»
+> Después de un día entero bajando junto al río, el aire empieza a oler a sal. Al atardecer llegáis a Puerto Salitre: casitas blancas con las puertas azules, redes tendidas como si fueran ropa, barcas pintadas de colores tumbadas en la arena y un muelle de madera donde las gaviotas se pelean por las cabezas de las sardinas. En la plaza hay una tienda con la puerta abierta, una herrería que suena «clin, clan» y una casita con un cartel con forma de frasco. Al final del muelle, una mujer de pelo blanco grita a las gaviotas como si fueran sus nietas.
 
 > [!DM]
-> Si un héroe le compra algo o la ayuda con la red, la Tía Marela le regala un paquete de **pescado seco** «para el camino». (También lo encontrarán en la cocina del barco, C5; así tienen dos oportunidades.)
+> Esta escena tiene dos partes: **comprar** y **preguntar**. Deja que se separen y vayan cada uno a donde quiera. Los niños disfrutan mucho de gastar su tesoro: dales tiempo.
 
-## 7. Capítulo 5: la Playa del Ancla Rota
+### Comprar
 
-> Al amanecer, la Playa del Ancla Rota está gris y tranquila. El mar se ha retirado y deja ver un camino de rocas negras que lleva hasta un barco enorme, tumbado de lado, con el mástil todavía de pie. En la arena hay un ancla de hierro partida por la mitad, clavada como si mordiera el suelo. Al fondo, en los acantilados, hay nidos enormes hechos de ramas, cuerdas y trozos de vela… y algo que brilla.
+Los héroes traen el oro de La Feria del Misterio. Precios en piezas de oro (PO):
 
-### Las arpías
+**La tienda de Ultramarinos Mareta** (provisiones)
 
-Las arpías los ven en cuanto pisan la arena. Graznilda baja planeando hasta una roca y sus hermanas se quedan en el acantilado.
+| Objeto | Precio | Para qué sirve |
+|---|---|---|
+| Raciones para un día | 1 PO | Comer en el viaje |
+| Cuerda (15 m) | 1 PO | Subir al mástil del barco o bajar a la bodega |
+| 3 antorchas | 1 PO | Luz. **Al cangrejo gigante no le gusta la luz fuerte** |
+| Pala | 2 PO | Cavar en la playa (sin pala, cavar cuesta el doble) |
+| Paquete de pescado seco | 1 PO | **Al cangrejo gigante le encanta** |
+| Red de pesca | 1 PO | Se lanza (ver abajo) |
 
-> Es medio mujer y medio pájaro, con plumas de color ceniza, un collar hecho de chapas, cucharas y botones, y unos ojos amarillos muy abiertos. Se aclara la garganta. «¡Visitantes! Qué suerte tenéis. Estáis a punto de escuchar la voz más bonita de toda la costa.» Y canta. Fatal. Fatal de verdad.
+**La botica de Doña Ortiga** (pociones)
 
-**Canto embelesador.** Cada héroe hace una salvación de Sabiduría **DC 11**. Si falla, da unos pasos bailando hacia Graznilda sin poder evitarlo (no le pasa nada más; es gracioso, no peligroso, mientras no haya pelea).
+| Objeto | Precio | Para qué sirve |
+|---|---|---|
+| Poción de curación | 25 PO | Recupera **2d4 + 2 vidas** |
+| Tapones de cera | 1 PO | Quien los lleve puestos **no oye el canto de las arpías** (no hace la salvación), pero tampoco oye a sus amigos |
+| Sales de despertar | 5 PO | Despierta al instante a un héroe dormido a 0 vidas, que vuelve con 1 vida (un solo uso) |
+| Pomada de algas | 3 PO | Cura **1d4 vidas** y quita el escozor de un pellizco |
 
-Los héroes pueden **hablar** o **luchar**. Deja que elijan.
+**La herrería de Bruno Yunque** (armas)
 
-#### Hablar con las arpías
+| Objeto | Precio | Daño |
+|---|---|---|
+| Daga | 2 PO | 1d4 |
+| Lanza | 1 PO | 1d6 |
+| Hacha de mano | 5 PO | 1d6 |
+| Espada corta | 10 PO | 1d6 |
+| Maza | 5 PO | 1d6 |
+| Arco corto + 20 flechas | 26 PO | 1d6 a distancia |
+| Escudo | 10 PO | +2 a la Defensa |
+| Palanca de hierro | 2 PO | **Ventaja para dar la vuelta al cangrejo gigante** (ver «Pinzarrota») |
 
-Graznilda quiere dos cosas: **que la admiren** y **cosas que brillen**. Cualquiera de estas cosas la gana para el grupo:
+> [!REGLA]
+> **Red de pesca.** Como acción, un héroe lanza la red a un enemigo cercano: Destreza **DC 11**. Si acierta, el enemigo queda **enredado** hasta que gaste su turno en soltarse. Una arpía enredada **no puede volar**; un cangrejo enredado **no puede atacar con las pinzas**. La red se rompe al soltarse.
+
+### Preguntar: las pistas personales
+
+Cada héroe elige **con quién habla** del pueblo. Cada persona del pueblo le cuenta **a ese héroe** lo que sabe. Si puedes, dale la pista en una tarjeta solo a ese jugador: así tendrán que **contárselo a los demás** con sus propias palabras.
+
+> [!DM]
+> Si un héroe se lo gana bien (le invita a algo, le ayuda, le hace reír o tira Carisma (persuasión) **DC 10**), cuéntale también el **secreto** de esa persona. Si hay menos de 5 jugadores, el que acabe primero puede hablar con una segunda persona.
+
+#### Tía Marela, la pescadora · los dos sitios
+
+> «¿La Rosa de los Vientos? ¡Claro que me acuerdo! Yo era una moza cuando se estrelló contra las Rocas Negras. Ahí sigue, tumbada de lado. Con la **marea baja** se llega andando, saltando de piedra en piedra. Con la marea alta, ni lo intentéis, que os come el mar. Y al lado de las rocas está la **Playa del Ancla Rota**, que se llama así por el ancla del barco, que quedó clavada en la arena. Dos sitios, criaturas: **el barco y la playa**. Lo que buscáis estará en uno… o en los dos.»
+
+- **Pista:** el naufragio está en las Rocas Negras y la Playa del Ancla Rota está justo al lado. Mañana al amanecer hay marea baja.
+- **Secreto:** «El capitán Brisa sobrevivió al naufragio. Lo vi remar hasta la playa con un cofre, cavar como un loco y volver al barco a por sus papeles. Esa misma noche subió la marea y no lo volvimos a ver.»
+
+#### Doña Ortiga, la boticaria · las arpías
+
+> «En el barco viven **arpías**. ¿Sabéis lo que son? Mitad mujer, mitad pájaro: cara de señora, alas de gaviota grande y garras de águila. Viven en lo alto, en nidos hechos con todo lo que roban. Y cantan. Cantan fatal, os lo juro, pero su canto **es mágico**: el que lo oye se pone a andar hacia ellas como un bobo, bailando, y entonces… ¡zas, las garras!»
+
+- **Pista: puntos débiles de las arpías.**
+  - **Los oídos:** con tapones de cera no te afecta su canto. «Para eso los vendo, ¿eh?»
+  - **Las alas mojadas:** si les tiras agua (un cubo, una ola, un hechizo de agua), no pueden volar hasta su siguiente turno.
+  - **La vanidad:** se creen las mejores cantantes del mundo. Si les dices que cantan bien, se ponen muy contentas. Y les vuelve locas **todo lo que brilla**.
+- **Secreto:** «No son malas del todo. Solo son unas presumidas y unas ladronas. Hace poco una de ellas me cambió un frasquito por un botón dorado. Muy educada.»
+
+#### Bruno Yunque, el herrero · el cangrejo gigante
+
+> «En la Playa del Ancla Rota vive un **cangrejo gigante**. Los del pueblo lo llaman **Pinzarrota**, porque una vez le rompió la pinza a una barca. ¡A una barca! Es grande como un carro, con un caparazón más duro que mi yunque. Se pasa el día enterrado en la arena, durmiendo, y solo se le ven los ojos, que salen en unos palitos. Si lo despiertas, pellizca. Y cuando pellizca, no suelta.»
+
+- **Pista: puntos débiles del cangrejo gigante.**
+  - **La barriga:** por arriba es duro como una piedra, pero **la barriga es blanda**. Si consigues darle la vuelta (Fuerza **DC 14**, con palanca con ventaja), queda **patas arriba**: su Defensa baja a **10** y no puede atacar hasta que se dé la vuelta (gasta un turno entero).
+  - **Los ojos:** los tiene en la punta de unos palitos y **no soporta la luz fuerte**. Una antorcha o la Vela-guía cerca de sus ojos: ataca con **desventaja** esa ronda.
+  - **De lado:** solo anda de lado. Quien se pone **delante o detrás** de él es más difícil de pillar.
+- **Secreto:** «Es un glotón. Le chifla el pescado seco. Con un buen paquete se queda tan contento que se olvida hasta de pellizcar.»
+
+#### Lino, el grumete · el tubo brillante
+
+Un niño del pueblo, de la edad de los héroes más jóvenes, que lo ve todo desde lo alto del muelle.
+
+> «Yo he subido a las Rocas Negras. ¡Pero no se lo digáis a mi madre! Vi a la arpía grande salir del camarote del capitán con un **tubo de metal brillante** en las garras y llevárselo a su nido, arriba del todo del mástil. Y luego se puso a cantar mirándose en él como si fuera un espejo.»
+
+- **Pista:** el mapa del capitán estaba en un tubo de latón y ahora lo tiene **la arpía jefa en su nido**, en lo alto del mástil.
+- **Secreto:** «Las arpías no salen cuando llueve. Ni cuando alguien canta mejor que ellas.»
+
+#### El viejo Tomás, el farero · el cofre del sol
+
+> «El capitán Brisa era amigo mío. Un hombre raro. Decía que su cofre no tenía cerradura porque **se abría con el sol**. Y que su mapa no lo entendería nadie que no supiera contar. ¡Contar! Como si los marineros supiéramos leer…»
+
+- **Pista:** el cofre del capitán se abre «con el sol» y su mapa está **en clave de números**.
+- **Secreto:** «Brisa me dijo una vez que llevaba algo en el cofre que no era suyo. Que se lo habían dado para guardarlo. Que nunca, nunca lo destapara. Y él nunca lo destapó.»
+
+> [!DM]
+> Al final de la escena, pregúntales **qué van a hacer primero**. Lo lógico es ir al barco a por el mapa y después a la playa, pero si van directos a la playa, no pasa nada: sin el mapa no sabrán dónde cavar (ver «Si van a la playa sin el mapa»). Pueden dormir en la posada de Puerto Salitre (descanso largo, 1 PO por héroe) y salir al amanecer con la marea baja.
+
+---
+
+## Escena 3 · El naufragio y la playa (sesión 2)
+
+> Al amanecer, el mar se ha retirado y deja ver un camino de rocas negras que lleva hasta un barco enorme, tumbado de lado, con el mástil todavía de pie. Junto a las rocas, la Playa del Ancla Rota está gris y tranquila: en la arena hay un ancla de hierro partida por la mitad, clavada como si mordiera el suelo. En lo alto del mástil del barco hay un nido enorme que brilla al sol.
+
+### Llegar al barco
+
+> [!REGLA]
+> **El camino de rocas.** Cada héroe hace Destreza (acrobacias) **DC 10**. Si falla, resbala y cae al agua: 1 de daño y llega empapado. El Monje y el Explorador pueden ayudar a otro (ventaja). Con una cuerda atada entre todos, nadie se cae.
+
+### 3A · La Rosa de los Vientos
+
+Pon el **mapa del naufragio del kit**. Las zonas son las que trae marcadas (C1 a C9).
+
+> El barco está cubierto de algas y percebes. La madera cruje con cada ola. Huele a sal y a pescado. Arriba, en la cofa, alguien está cantando. Muy mal.
+
+> [!DM]
+> **Lo importante aquí es el tubo del mapa**, que está en el nido de Graznilda, en la cofa. El **diario del capitán** (C4) explica el mapa y la cerradura del cofre. El resto de zonas son opcionales: úsalas si sobra tiempo o si los niños quieren explorar.
+
+#### C1 · Cubierta principal: las arpías
+
+> La cubierta está inclinada y resbaladiza. Hay cuerdas por todas partes y una escalera de cuerda que sube por el mástil hasta la cofa. En cuanto ponéis un pie en la cubierta, el canto se para. Una cabeza con plumas de color ceniza asoma por el borde del nido. «¡Visitantes! ¡Hermanas, tenemos público!»
+
+**Graznilda** baja planeando hasta la barandilla. Sus hermanas **Chirra** y **Pluma** se posan en las vergas.
+
+> Es medio mujer y medio pájaro, con plumas grises, un collar hecho de chapas, cucharas y botones, y unos ojos amarillos muy abiertos. Se aclara la garganta. «Estáis a punto de escuchar la voz más bonita de todo el mar.» Y canta. Fatal. Fatal de verdad.
+
+**Canto embelesador.** Cada héroe sin tapones hace una salvación de Sabiduría **DC 11**. Si falla, da unos pasos bailando hacia Graznilda sin poder evitarlo. Mientras no haya pelea, solo es gracioso.
+
+Los héroes pueden **hablar**, **colarse** o **luchar**. Deja que elijan.
+
+##### Hablar con las arpías
+
+Graznilda quiere **que la admiren** y **cosas que brillen**. El tubo del mapa es «su espejo» y no lo quiere soltar, pero lo cambia por algo que brille más.
 
 | Qué hacen | Tirada |
 |---|---|
 | Decirle que canta precioso | Carisma (engaño) **DC 12**, o (persuasión) **DC 10** si alguien de verdad le encuentra algo bonito |
 | Cantar con ella (si lo hace el Bardo, ventaja) | Carisma (interpretación) **DC 11** |
-| Regalarle algo que brille (una moneda de oro, un anillo, una cuchara…) | Sin tirada. Cuanto más brille, más contenta |
-| Enseñarle la Vela-guía o el Ojo de Polilla | Sin tirada, pero la querrá **para ella** y se enfadará si no se la dan |
+| Cambiarle el tubo por algo que brille (monedas de oro, un anillo, un escudo bruñido, la Vela-guía…) | Sin tirada. Por **10 PO** o un objeto bonito, trato hecho |
+| Cantar **mejor** que ella (secreto de Lino) | Carisma (interpretación) **DC 14**. Si lo logran, Graznilda se ofende tanto que se va volando con sus hermanas… y se olvida el tubo |
 
-**Si se hacen amigas**, Graznilda cuenta (con mucho teatro):
+**Si se hacen amigas**, Graznilda les da el tubo y les cuenta, con mucho teatro:
 
-- «El cofre del capitán se cayó por el suelo de su camarote. ¡Cataplof! Cayó y cayó hasta el fondo del barco. Lo vi yo.»
-- «En el fondo vive Pinzarrota. Un cangrejo gordísimo. Le chifla el pescado seco. Y morder.»
-- «Los marineros de niebla todavía hacen la guardia. Solo obedecen al que manda desde el timón.»
-- Y, en voz baja, la frase misteriosa: «¿La Dama? Ay, la Dama. A mi abuela también le prometió algo. Y se lo pagó, eso sí. Siempre paga. Lo que no sé es si eso es bueno.»
+- «Lo saqué del camarote del capitán. Allí hay un libro aburridísimo, sin dibujos.» (el diario, en C4)
+- «Cuidado con el bicho de la playa. Una vez me pellizcó una pluma de la cola. ¡Mi pluma favorita!»
+- Y, en voz baja: «¿La Dama? Ay, la Dama. A mi abuela también le prometió algo. Y se lo pagó, eso sí. Siempre paga. Lo que no sé es si eso es bueno.»
 
-> [!DM]
-> Si son amigas, Graznilda **no molesta** en el barco y vuelve al final para despedirse (ver «La vuelta de la arpía»).
+##### Colarse en el nido
 
-#### Luchar con las arpías
+Mientras uno distrae a Graznilda (cantando con ella, por ejemplo), otro sube por el mástil: Fuerza (atletismo) **DC 10** para trepar y Destreza (sigilo) **DC 13** para coger el tubo sin que lo vean. En el nido hay además chapas, cucharas, botones y **3 PO**. Si los pillan, hay pelea.
 
-> Graznilda grita ofendida. «¡Groseros! ¡Ingratos! ¡Hermanas!» Chirra y Pluma se lanzan desde el acantilado.
+##### Luchar con las arpías
+
+> Graznilda grita ofendida. «¡Groseros! ¡Ingratos! ¡Hermanas!» Las tres se lanzan desde las vergas.
 
 | Graznilda (arpía jefa) | Valor |
 |---|---|
 | Defensa (CA) | 11 |
 | Vidas (PG) | 16 |
 | Ataque (garras) | +3 a golpear, daño 1d6 + 1 |
-| **Canto embelesador (rondas 1 y 3)** | En vez de atacar, canta: cada héroe hace salvación de Sabiduría **DC 11**. Si falla, pierde su movimiento y lo gasta en acercarse bailando a ella. |
+| **Canto embelesador (rondas 1 y 3)** | En vez de atacar, canta: cada héroe sin tapones hace salvación de Sabiduría **DC 11**. Si falla, pierde su movimiento y lo gasta en acercarse bailando a ella. |
 
 | Chirra y Pluma (cada una) | Valor |
 |---|---|
@@ -401,43 +499,63 @@ Graznilda quiere dos cosas: **que la admiren** y **cosas que brillen**. Cualquie
 | **Volar** | Pueden alejarse volando sin que las ataquen. |
 
 > [!REGLA]
-> **Huyen, no mueren.** Cuando una arpía llega a 0 vidas, sale volando, chillando y soltando plumas. Si cae Graznilda, sus hermanas huyen con ella. **Graznilda se guarda el rencor**: volverá al final (ver «La vuelta de la arpía»).
+> **Puntos débiles** (los de Doña Ortiga): tapones de cera contra el canto; agua sobre las alas, y no vuelan hasta su siguiente turno; red de pesca, y no vuelan hasta soltarse.
+>
+> **Huyen, no mueren.** A 0 vidas, una arpía sale volando, chillando y soltando plumas. Si cae Graznilda, sus hermanas huyen con ella y **el tubo se queda en el nido**.
 >
 > **Escalado.** *3 jugadores:* solo bajan Graznilda y Chirra. *5 jugadores:* Graznilda **20 vidas** y canta también en la ronda 2.
 
-### Las señales de la playa
+#### C2 · Castillo de proa
 
-Para encontrar el mapa enterrado hay que seguir el poema. Dibuja la playa en un folio (o con objetos sobre la mesa) con estas tres cosas separadas: **el ancla rota**, **una roca con forma de tortuga** y **una palmera torcida**, con el mar en un lado.
+> Una plataforma elevada en la punta del barco, con una ballesta gigante oxidada y la cuerda rota.
 
-| Señal | Cómo la encuentran |
+- **Reparar la ballesta:** Inteligencia **DC 13** (con una cuerda, ventaja). Tiene **un disparo**: +5 a golpear, 2d6 de daño. Si las arpías siguen enfadadas, **solo con verla apuntarles, se van**.
+
+#### C3 · Alcázar (el timón) y C4 · Camarote del capitán
+
+> En la parte de atrás está el timón, todavía entero. Debajo, la puerta del camarote del capitán, atrancada por dentro.
+
+- **Los marineros de niebla.** En el camarote hacen guardia **dos marineros de niebla**: niebla con forma de marinero que sigue vigilando el barco. Obedecen al que manda **desde el timón**: si un héroe se pone al timón y da una orden de capitán («¡Fin de la guardia, marineros!»), tira Carisma (persuasión o intimidación) **DC 12**. Si lo logra, saludan, sonríen y se deshacen en espuma sin pelear. Si no, abren la puerta ellos mismos y atacan.
+- **Abrir la puerta:** Fuerza (atletismo) **DC 12**, o Destreza (juego de manos) **DC 12** con algo fino por la rendija.
+- **Dentro:** una cama, un escritorio con **30 PO** en un cajón, un soporte vacío con forma de tubo (donde estaba el mapa) y el **Diario del capitán**.
+
+| Marinero de niebla (cada uno) | Valor |
 |---|---|
-| El ancla rota | Se ve desde el principio |
-| La roca-tortuga («nariz de tortuga que mira la luna») | Sabiduría (percepción) **DC 10**: una roca redonda con una «cabeza» que apunta al cielo |
-| La palmera torcida | Sabiduría (percepción) **DC 10**, o la ven al subir a cualquier duna |
+| Defensa (CA) | 10 |
+| Vidas (PG) | 9 |
+| Ataque (golpe helado) | +3 a golpear, daño 1d6 |
+| **Espuma** | A 0 vidas se deshace en espuma de mar con un suspiro. |
 
-**La solución:** se traza una línea **del ancla a la tortuga** y otra **desde la palmera hacia el mar**. Donde se cruzan las dos líneas está el escondite.
+**Examinar el Diario del capitán** · Inteligencia (investigación) **DC 10**
 
-> [!DM]
-> Lo más divertido es que lo hagan **de verdad** sobre el folio: dales un lápiz o dos trozos de cuerda para marcar las líneas. Si cavan en otro sitio, dales una sorpresa de la tabla y que lo vuelvan a intentar.
+> Casi todas las páginas están borrosas por el agua, pero la última se lee bien: «He enterrado el cofre en la playa, donde dice el mapa. El cofre no tiene llave: se abre con un día entero de sol, desde que nace hasta que se va a dormir. Lo que lleva envuelto en el velo no es mío. No lo destapé nunca.»
 
-| Si cavan en el sitio equivocado (1d6) |
-|---|
-| 1. Una bota vieja llena de agua. |
-| 2. Un cangrejito que pellizca un dedo (1 de daño y muchas risas). |
-| 3. Una botella vacía con un papel que dice «aquí no». |
-| 4. Una moneda de cobre muy oxidada. |
-| 5. Una concha enorme: si te la pones en la oreja, se oye a Graznilda cantar (fatal). |
-| 6. Nada. Arena y más arena. |
+**Si falla:** solo se lee «… enterrado en la playa…» y «… un día entero de sol…».
 
-**Cavar en el sitio correcto:** Fuerza (atletismo) **DC 8**, o sin tirada si cavan entre todos. Encuentran una **caja de madera** con una **botella** dentro. En la botella hay un papel enrollado: **el mapa del naufragio**.
+#### Zonas opcionales
 
-## 8. Capítulo 6: el mapa del naufragio
+| Zona | Qué hay |
+|---|---|
+| **C5 · Cocina** | Una olla que hace «blup, blup» sin fuego: dentro hay un pececito enfadado. Si lo devuelven al mar, ese héroe tiene **ventaja** en su siguiente tirada. En una caja seca, **pescado seco** (por si no compraron). |
+| **C6 · Camarotes de la tripulación** | Tabla podrida: Sabiduría (percepción) **DC 12** para verla; si no, el primero que pase hace Destreza **DC 11** o cae a C8 (1d4 de daño y chapuzón). En un baúl, un **silbato de contramaestre**: soplado al timón, da ventaja para despedir a los marineros de niebla. |
+| **C7 · Comedor** | Un marinero de niebla sentado, solo y triste. No ataca. Si alguien brinda con él o le canta, sonríe y dice: «El capitán contaba los pasos en la arena. Del ancla a la tortuga. Siempre decía eso». Y se deshace en espuma, contento. |
+| **C8 y C9 · Cubierta inferior y bodega** | Agua por las rodillas (terreno difícil), peces plateados y barriles podridos. En un barril de la bodega, una bolsita de **perlas** que vale **20 PO**. |
 
-El mapa es un dibujo del barco por dentro, con tres pisos (cubierta, camarotes y bodega). Junto al dibujo hay **una rosa de los vientos** y **dos mensajes en clave**.
+### El mapa del capitán
 
-### La rosa de los vientos del mapa
+Dentro del tubo de latón hay un papel enrollado: **el mapa de la playa**. Tiene un dibujo de la playa, una rosa de los vientos, un poema y dos mensajes en clave.
 
-En cada punta de la rosa, en vez de letras, hay un dibujo:
+**El dibujo de la playa:** el ancla rota, una roca con forma de tortuga, una palmera torcida y el mar. Ninguna X.
+
+**El poema (dónde cavar):**
+
+> Ancla rota que muerde la arena,\
+> nariz de tortuga que mira la luna llena:\
+> camina del ancla a la tortuga sin parar,\
+> luego, desde la palmera, camina hacia el mar.\
+> Allí donde se crucen, cava, y me vas a encontrar.
+
+**La rosa de los vientos:** en cada punta, en vez de una letra, hay un dibujo.
 
 | Punta | Dibujo |
 |---|---|
@@ -446,9 +564,7 @@ En cada punta de la rosa, en vez de letras, hay un dibujo:
 | Oeste | Un sol medio escondido, rojo (atardecer) |
 | Norte | Una estrella sola (la noche) |
 
-### Los mensajes en clave
-
-La clave está escrita en el borde del mapa: **cada número es una letra** (A = 1, B = 2, C = 3…). Dales la tabla para que descifren.
+**Los mensajes en clave:** en el borde del mapa está la clave, **cada número es una letra** (A = 1, B = 2, C = 3…). Dales la tabla para descifrar.
 
 | A | B | C | D | E | F | G | H | I | J | K | L | M | N |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -460,143 +576,83 @@ La clave está escrita en el borde del mapa: **cada número es una letra** (A = 
 
 | Mensaje en el mapa | Solución |
 |---|---|
-| 5-12 · 3-16-6-19-5 · 3-1-26-16 · 1-12 · 6-16-14-4-16 | **EL COFRE CAYO AL FONDO** |
+| 3-22-9-4-1-4-16 · 3-16-14 · 5-12 · 3-1-14-7-19-5-10-16 | **CUIDADO CON EL CANGREJO** |
 | 20-9-7-22-5 · 1-12 · 20-16-12 | **SIGUE AL SOL** |
 
 > [!PISTA]
 > Para los más pequeños, que cada niño descifre una palabra. Si alguien se atasca: Inteligencia (investigación) **DC 10** y le dices una letra.
 
 > [!DM]
-> «El cofre cayó al fondo» les dice que el cofre **no** está en el camarote del capitán, sino en la **bodega (C9)**. «Sigue al sol» es la clave de la cerradura del cofre: el sol **sale** por el Este, a **mediodía** está en el Sur, se **pone** por el Oeste y luego llega la **noche** (Norte). En el mapa, además, hay una pluma dibujada en lo alto del mástil (la cofa, el nido de Graznilda) y un camino de piedras punteado desde la playa.
+> «Sigue al sol» es la clave del cofre: el sol **sale** por el Este, a **mediodía** está en el Sur, se **pone** por el Oeste y luego llega la **noche** (Norte). Si leyeron el diario del capitán, lo tendrán más fácil.
 
-### Llegar al barco
+### 3B · La Playa del Ancla Rota
 
-Con la marea baja, el camino de rocas llega hasta el barco.
+Dibuja la playa en un folio (o con objetos sobre la mesa): **el ancla rota**, **la roca-tortuga** y **la palmera torcida**, con el mar en un lado. Que se parezca al dibujo del mapa.
 
-> [!REGLA]
-> **El camino de rocas.** Cada héroe hace Destreza (acrobacias) **DC 10**. Si falla, resbala y cae al agua: 1 de daño y llega empapado (sin más consecuencias). El Monje y el Explorador pueden ayudar a otro (ventaja).
+> La arena está fría y llena de conchas. El ancla rota asoma clavada, más grande que vosotros. Hay huellas raras por todas partes: marcas de muchas patitas que van de lado. Y en medio de la playa, un montículo de arena con dos palitos que salen hacia arriba. Los palitos se mueven. Os están mirando.
 
-## 9. Capítulo 7: la Rosa de los Vientos (mazmorra)
+#### Las señales
 
-Pon el **mapa del naufragio del kit**. Las zonas son las que trae marcadas (C1 a C9).
+| Señal | Cómo la encuentran |
+|---|---|
+| El ancla rota | Se ve desde el principio |
+| La roca-tortuga | Sabiduría (percepción) **DC 10**: una roca redonda con una «cabeza» que apunta al cielo |
+| La palmera torcida | Sabiduría (percepción) **DC 10**, o la ven al subir a una duna |
 
-> El barco está tumbado de lado sobre las rocas, cubierto de algas y percebes. La madera cruje con cada ola. Huele a sal, a pescado y a algo muy viejo. En lo alto del mástil, en la cofa, hay un nido de ramas y trapos que brilla al sol.
+**La solución:** una línea **del ancla a la tortuga** y otra **desde la palmera hacia el mar**. Donde se cruzan está el cofre… y **justo encima duerme Pinzarrota**.
 
 > [!DM]
-> Los héroes pueden ir en el orden que quieran. **Atajos hacia la bodega:** la escotilla grande de la cubierta (C1) o el agujero del camarote del capitán (C4 → C8 → C9). Si van directos a la bodega sin el pescado seco ni el diario, Pinzarrota será más difícil, pero se puede.
+> Que lo hagan **de verdad** sobre el folio, con un lápiz o dos trozos de cuerda. Si cavan en otro sitio, tira en la tabla y que lo vuelvan a intentar.
 
-### C1 · Cubierta principal
+| Si cavan en el sitio equivocado (1d6) |
+|---|
+| 1. Una bota vieja llena de agua. |
+| 2. Un cangrejito que pellizca un dedo (1 de daño y muchas risas). |
+| 3. Una botella vacía con un papel que dice «aquí no». |
+| 4. Una moneda de cobre muy oxidada. |
+| 5. Una concha enorme: si te la pones en la oreja, se oye a Graznilda cantar (fatal). |
+| 6. Nada. Arena y más arena. |
 
-> La cubierta está inclinada y resbaladiza. Hay cuerdas por todas partes, una escotilla enorme que baja a la bodega y una escalera de cuerda que sube por el mástil hasta la cofa.
+#### Si van a la playa sin el mapa
 
-- **Dos cangrejos gigantes** toman el sol junto a la escotilla. Atacan si alguien se acerca a menos de 2 casillas.
-- **La cofa (nido de Graznilda):** se sube con Fuerza (atletismo) **DC 10**. Hay chapas, cucharas, botones y **3 PO**. Si se llevan algo y Graznilda no es su amiga, volverá enfadada al final. Si es su amiga y lo cogen, también se enfada.
-- **La escotilla:** baja a la bodega (C9) por una escalera podrida. Destreza **DC 12** para bajar sin caer (si fallan, caen al agua de la bodega: 1d4 de daño).
+Pueden buscar a ciegas: cada intento de cavar es un tiro en la tabla de arriba, y con el **6** sale una pista (un trozo de madera con la frase «del ancla a la tortuga»). Pinzarrota se despierta al **tercer intento**. Es mejor que vuelvan al barco a por el mapa.
 
-| Cangrejo gigante (cada uno) | Valor |
-|---|---|
-| Defensa (CA) | 15 |
-| Vidas (PG) | 8 |
-| Ataque (pinza) | +3 a golpear, daño 1d6 + 1 |
+#### Pinzarrota, el cangrejo gigante
 
-> [!REGLA]
-> **Escalado.** *3 jugadores:* un solo cangrejo. *5 jugadores:* tres cangrejos.
+Cuando se acercan al sitio donde se cruzan las líneas, el montículo se mueve. La arena cae a chorros y sale un cangrejo grande como un carro.
 
-### C2 · Castillo de proa
-
-> Una plataforma elevada en la punta del barco. Aquí hay una ballesta gigante, oxidada, con la cuerda rota.
-
-- **Reparar la ballesta:** Inteligencia **DC 13** (con herramientas o con una cuerda del barco, ventaja). Si lo logran, tiene **un disparo**: +5 a golpear, 2d6 de daño. Sirve mucho si Graznilda vuelve enfadada: **solo con verla apuntándole, ella huye**.
-
-### C3 · Alcázar (el timón)
-
-> En la parte de atrás, sobre una plataforma, está el timón del barco, todavía entero. Al tocarlo, gira solo un poquito… y desde algún sitio debajo de vosotros llega un ruido de pasos.
-
-- **Los marineros de niebla obedecen al que manda desde el timón.** Si un héroe se pone al timón y da una orden de capitán («¡Fin de la guardia, marineros!», «¡Todos a descansar!»), tira Carisma (persuasión o intimidación) **DC 12**. Si lo logra, los marineros del camarote (C4) **saludan, sonríen y se deshacen en espuma** sin pelear.
-- **Si mueven el timón de golpe o lo tiran**, el ruido despierta a los marineros: estarán esperando con los puños preparados en C4.
-
-### C4 · Camarote del capitán
-
-> La puerta está atrancada por dentro con una barra de madera medio podrida.
-
-- **Abrir:** Fuerza (atletismo) **DC 12** para romper la barra, o Destreza (juego de manos) **DC 12** con algo fino por la rendija para levantarla.
-- **Dentro hay dos marineros de niebla** (salvo que los hayan despedido desde el timón), haciendo guardia junto a la cama.
-- **El agujero:** junto a la cama hay un agujero enorme en el suelo. Se ve el agua de abajo (C8) y, más abajo todavía, oscuridad (C9). Por aquí cayó el cofre.
-- **El escritorio:** 30 PO en un cajón y el **Diario del capitán**.
-
-| Marinero de niebla (cada uno) | Valor |
-|---|---|
-| Defensa (CA) | 10 |
-| Vidas (PG) | 9 |
-| Ataque (golpe helado) | +3 a golpear, daño 1d6 |
-| **Espuma** | Al llegar a 0 vidas se deshace en espuma de mar con un suspiro. |
-
-**Examinar el Diario del capitán** · Inteligencia (investigación) **DC 10**
-
-> La mayoría de las páginas están borrosas por el agua, pero la última se lee bien: «Mi cofre no se abre con llave. Se abre con un día entero de sol: desde que nace hasta que se va a dormir. Quien no sepa por dónde camina el sol, que no toque mi cofre.»
-
-**Si falla:** solo se lee «… un día entero de sol…». (Les vale si ya descifraron «Sigue al sol» en el mapa.)
-
-### C5 · Cocina
-
-> Una cocina estrecha con ollas colgadas y un fogón de hierro. Una olla sigue haciendo «blup, blup» aunque no hay fuego debajo.
-
-- **La olla que burbujea:** dentro solo hay agua de mar y un pececito muy enfadado. Si lo devuelven al mar, el héroe tiene **ventaja** en su siguiente tirada (¡buena suerte de marinero!).
-- **Pescado seco:** en una caja que no se ha mojado. Sirve para **calmar a Pinzarrota** en la bodega.
-
-### C6 · Camarotes de la tripulación
-
-> Hamacas rotas colgando, baúles volcados y ropa de marinero tirada por el suelo.
-
-- **Tabla podrida (trampa):** Sabiduría (percepción) **DC 12** para verla. Si nadie la ve, el primero que pase hace Destreza **DC 11**; si falla, cae a la cubierta inferior (C8): 1d4 de daño y chapuzón.
-- **En un baúl:** un **silbato de contramaestre**. Si se sopla al timón, la tirada para despedir a los marineros de niebla tiene ventaja.
-
-### C7 · Comedor
-
-> Una mesa larga, todavía puesta, con platos de lata y vasos llenos de agua salada. En la cabecera hay un marinero de niebla sentado, solo, con la cabeza apoyada en una mano.
-
-- **Este marinero no ataca.** Está triste porque nadie brinda con él desde que se hundió el barco. Si un héroe se sienta y brinda con él (o le canta una canción de marineros), sonríe y dice: «El cofre está con el cangrejo gordo. Dadle de comer y os dejará en paz. Y cuidado con lo que lleve el velo… el capitán nunca quiso mirarlo». Después se deshace en espuma, contento.
-- Si lo atacan, se deshace sin pelear y no dice nada.
-
-### C8 · Cubierta inferior
-
-> El agua os llega por las rodillas. Está fría y se mueven cosas pequeñas entre vuestras piernas: peces plateados que huyen al veros. Arriba hay un agujero en el techo, y en el suelo otro igual, por el que se ve la oscuridad de la bodega.
-
-- **Terreno difícil:** con el agua, cada casilla cuenta doble para moverse.
-- **Bajar por el agujero a la bodega:** Destreza **DC 10** con una cuerda, o saltar al agua de abajo (1d4 de daño y chapuzón).
-
-### C9 · Bodega: Pinzarrota y el cofre
-
-> La bodega está casi a oscuras. Por una brecha del casco entra un rayito de luz verde del mar. Hay barriles podridos, redes, cadenas… y, en el centro, una montaña de caparazón cubierta de algas que sube y baja, sube y baja. Está roncando. Debajo de la montaña asoma una esquina de un cofre con una rosa de los vientos de bronce en la tapa.
-
-> [!DM]
-> Si llevan la Vela-guía o el Ojo de Polilla, que los usen aquí: con luz, la escena se ve mucho mejor y tienen ventaja para moverse sin despertar a Pinzarrota.
-
-**Pinzarrota está dormido encima del cofre.** Opciones:
+Opciones (los puntos débiles del herrero):
 
 | Qué hacen | Qué pasa |
 |---|---|
-| Ofrecerle el **pescado seco** | Pinzarrota se despierta, huele, hace «clac, clac» feliz, se aparta a comer en un rincón y **deja el cofre**. No hace falta tirada |
-| Calmarlo sin comida | Sabiduría (trato con animales) **DC 13**. Si lo logran, se aparta medio dormido |
-| Mover el cofre sin despertarlo | Destreza (sigilo) **DC 14** para todo el grupo (basta con que la mitad lo logre) |
+| Ofrecerle **pescado seco** | Se despierta, huele, hace «clac, clac» feliz, se va de lado a comer junto al agua y **deja el sitio libre**. Sin tirada |
+| Calmarlo sin comida | Sabiduría (trato con animales) **DC 13**. Si lo logran, se vuelve a enterrar un poco más allá |
+| Asustarlo con luz | Una antorcha o la Vela-guía en sus ojos, y Carisma (intimidación) **DC 12**: se mete en el mar |
 | Atacar, o si fallan lo anterior | Combate |
 
 | Pinzarrota | Valor |
 |---|---|
-| Defensa (CA) | 15 |
+| Defensa (CA) | 15 (patas arriba, **10**) |
 | Vidas (PG) | 26 |
 | Ataque (pinza) | +4 a golpear, daño 1d8 + 2 |
 | **Agarre** | Si acierta con la pinza, el héroe queda atrapado. Para soltarse: Fuerza (atletismo) o Destreza (acrobacias) **DC 12** como acción. |
-| **Pescado seco** | Si en pleno combate alguien le lanza el pescado seco (acción), Pinzarrota deja de luchar y se va a comer. |
+| **Pescado seco** | Si en pleno combate alguien le lanza el pescado seco (acción), deja de luchar y se va a comer. |
 
 > [!REGLA]
-> **Escalado.** *3 jugadores:* **20 vidas**. *5 jugadores:* **34 vidas**, y el Agarre no le impide atacar con la otra pinza (+4, 1d6).
+> **Puntos débiles** (los de Bruno Yunque):
+> - **Darle la vuelta:** como acción, Fuerza (atletismo) **DC 14** (con palanca, ventaja; si ayudan dos héroes a la vez, ventaja también). Queda **patas arriba**: Defensa **10** y no ataca hasta que gaste un turno entero en darse la vuelta.
+> - **Luz en los ojos:** una antorcha o la Vela-guía al lado, y ataca con **desventaja** esa ronda.
+> - **Red de pesca:** enredado, no puede usar las pinzas.
 >
-> **Pinzarrota no muere:** a 0 vidas se mete por la brecha del casco y se va al mar, ofendidísimo.
+> **Escalado.** *3 jugadores:* **20 vidas**. *5 jugadores:* **34 vidas**, y ataca con las dos pinzas (+4, 1d8 + 2 y 1d6).
+>
+> **Pinzarrota no muere:** a 0 vidas se va de lado hasta el mar, ofendidísimo.
 
-### El cofre de la Rosa de los Vientos
+#### El cofre del capitán Brisa
 
-> El cofre es pesado, de madera negra con remaches de bronce. No tiene cerradura. En la tapa hay una rosa de los vientos con cuatro puntas que se pueden apretar como botones.
+**Cavar en el sitio correcto:** con pala, sin tirada; sin pala, Fuerza (atletismo) **DC 10** o cavar entre todos.
+
+> Un poco más abajo, la pala hace «toc». Es un cofre de madera negra con remaches de bronce. No tiene cerradura. En la tapa hay una rosa de los vientos con cuatro puntas que se pueden apretar como botones.
 
 **Se abre apretando las puntas en el orden del sol:** **Este → Sur → Oeste → Norte** (amanecer, mediodía, atardecer, noche).
 
@@ -607,7 +663,7 @@ Pon el **mapa del naufragio del kit**. Las zonas son las que trae marcadas (C1 a
 
 **Dentro del cofre:**
 
-- **150 PO** (la paga prometida por la Dama) y una bolsita de perlas que vale **50 PO** más.
+- **150 PO** (la paga prometida por la Dama).
 - **Dos pociones de curación.**
 - **La Brújula de la Rosa:** su aguja no señala el norte, sino **lo que más deseas** en este momento. Una vez por sesión, quien la lleve tiene ventaja en una tirada para orientarse o para encontrar algo.
 - **Un objeto envuelto en un velo dorado**, atado con un cordón. Tiene una etiqueta: *«Para la Dama. No lo destapéis.»*
@@ -619,17 +675,12 @@ Pon el **mapa del naufragio del kit**. Las zonas son las que trae marcadas (C1 a
 
 **¡Suben a nivel 3!** Al abrir el cofre.
 
-### La vuelta de la arpía
-
-Cuando salen a la cubierta (C1) con el cofre:
-
-- **Si Graznilda es su enemiga o le han robado del nido:** aterriza en la cubierta con un golpe que hace temblar el barco. Viene sola y con la mitad de sus vidas (o con 10 si no lucharon antes). Quiere **algo que brille del cofre**. Pueden darle algo (se va contenta), asustarla con la ballesta reparada (huye al momento) o luchar.
-- **Si Graznilda es su amiga:** baja a despedirse, mira el paquete del velo, se pone muy seria y dice: «Mi abuela entregó una cosa así a la Dama. Y la Dama le pagó. Siempre paga». Luego les canta una canción de despedida. Fatal, pero con mucho cariño.
-
 > [!DM]
-> Avísales de que la marea empieza a subir: tienen que volver por el camino de rocas (Destreza **DC 8**, más fácil que a la ida).
+> **Despedida en Puerto Salitre.** Si vuelven al pueblo, la Tía Marela los invita a sardinas y Lino quiere saberlo todo. Si las arpías son sus amigas, Graznilda pasa volando y les canta una canción de despedida. Fatal, pero con mucho cariño.
 
-## 10. Capítulo 8: la decisión del velo
+---
+
+## La decisión del velo
 
 > Esa misma noche, de vuelta en el Valle Verde, veis la farola de la colina brillando dorada como siempre. Pero esta vez, cuando os acercáis, a sus pies hay una sola vela, ya encendida, y junto a ella una bandeja de plata vacía. Ni rastro de Velina. Solo el viento, y la llama, que no tiembla.
 
@@ -644,15 +695,16 @@ Los héroes deciden qué hacer con el objeto del velo:
 
 ### Cierre de la sesión
 
-> Fliflas tendrá que componer otra estrofa: la de los héroes que hablaron con una mensajera de velos, que hicieron amigas (o enemigas) a unas arpías que cantan fatal, que descifraron un mapa en una botella y que abrieron el cofre de un capitán siguiendo el camino del sol. Vuestros héroes ya son de nivel 3. Y en algún lugar, alguien con mil velos sabe vuestros nombres.
+> Fliflas tendrá que componer otra estrofa: la de los héroes que hablaron con una mensajera de velos, que hicieron amigas (o enemigas) a unas arpías que cantan fatal, que recorrieron Puerto Salitre preguntando a todo el mundo, que descifraron el mapa de un capitán y que desenterraron su cofre de debajo de un cangrejo gigante siguiendo el camino del sol. Vuestros héroes ya son de nivel 3. Y en algún lugar, alguien con mil velos sabe vuestros nombres.
 
 > [!DM]
 > Pregunta qué parte les ha gustado más y qué personaje querrían volver a ver. Las próximas partidas se cuelgan en **gremio.lamaltesa.dev**.
 
 ## Pendiente (material)
 
-- Portada (`portada.jpg`) y retratos de Velina, Graznilda y Pinzarrota.
-- Carta de la Dama imprimible (con el poema ANCLA y el sello de velo).
-- Mapa en la botella imprimible: el barco en tres pisos, la rosa de los vientos con los cuatro soles y los dos mensajes en números.
-- Hoja de la playa para el folio (ancla, roca-tortuga y palmera) y cartas de objeto: Vela-guía, Ojo de Polilla, Brújula de la Rosa, Diario del capitán, Pescado seco y el paquete del velo.
-- Música por escena: colina de noche, playa con gaviotas, barco que cruje y bodega.
+- Portada (`portada.jpg`) y retratos de Velina, Graznilda, Pinzarrota y la gente de Puerto Salitre.
+- Carta de la Dama imprimible (con el sello de velo).
+- Tarjetas de pistas personales (una por persona del pueblo, con pista y secreto) y lista de precios de las tres tiendas.
+- Mapa del capitán imprimible: la playa, el poema, la rosa de los vientos con los cuatro soles y los dos mensajes en números.
+- Hoja de la playa para el folio (ancla, roca-tortuga y palmera) y cartas de objeto: Vela-guía, Ojo de Polilla, Brújula de la Rosa, Diario del capitán, tapones de cera, red, palanca, pescado seco y el paquete del velo.
+- Música por escena: colina de noche, puerto de pescadores, barco que cruje y playa con gaviotas.
