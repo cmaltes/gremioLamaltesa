@@ -182,7 +182,7 @@ miniaturas:
     nota: La gente del pueblo (peana de 1 casilla)
   - titulo: Muñecos de papel · grandes
     archivo: /aventuras/la-ultima-farola/miniaturas/la-ultima-farola-munecos-3.png
-    nota: Cirio Mayor y Pinzarrota (peana de 2 casillas)
+    nota: Cirio Mayor y Pinzarrota (peana de 2 casillas) y ficha de Pinzarrota de 2×2 para el mapa
 descargas:
   - titulo: Hoja de seguimiento del master
     archivo: /aventuras/la-ultima-farola/descargas/la-ultima-farola-seguimiento.pdf
@@ -783,7 +783,7 @@ Pueden buscar a ciegas: cada intento de cavar es un tiro en la tabla de arriba, 
 
 #### Pinzarrota, el cangrejo gigante
 
-Cuando se acercan al sitio donde se cruzan las líneas, el montículo se mueve. La arena cae a chorros y sale un cangrejo grande como un carro.
+Cuando se acercan al sitio donde se cruzan las líneas, el montículo se mueve. La arena cae a chorros y sale un cangrejo grande como un carro. **En el mapa ocupa 2×2 casillas.**
 
 Opciones (los puntos débiles del herrero):
 

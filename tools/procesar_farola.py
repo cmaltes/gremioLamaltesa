@@ -9,8 +9,9 @@ from PIL import Image, ImageDraw, ImageFilter
 RAIZ = Path(__file__).resolve().parent.parent
 ORI = RAIZ / "_originales/farola"
 DIR = RAIZ / "public/aventuras/la-ultima-farola"
-# nombre: (imagen elegida, retrato: lado como fracción del alto; None = figura entera)
-PJ = {"velina": ("velina-s13", .36), "graznilda": ("chirra-s12", .40), "chirra": ("chirra-s11", .40), "pluma": ("pluma-s61", .36),
+# nombre: (imagen elegida, retrato: lado como fracción del alto; None = figura entera;
+# (cx, cy, lado) = caja de la cara, para las arpías, cuyas alas quedan más altas que la cabeza)
+PJ = {"velina": ("velina-s13", .36), "graznilda": ("graznilda-s61", (.47, .37, .30)), "chirra": ("chirra-s81", (.55, .31, .31)), "pluma": ("pluma-s61", (.45, .23, .36)),
       "pinzarrota": ("pinzarrota-s61", None), "candelilla": ("candelilla-s63", None), "cirio-mayor": ("cirio-mayor-s12", None),
       "marinero-niebla": ("marinero-niebla-s2", .34), "marela": ("marela-s1", .30), "ortiga": ("ortiga-s2", .32), "bruno": ("bruno-s2", .32),
       "lino": ("lino-s1", .34), "tomas": ("tomas-s2", .32)}
@@ -40,12 +41,13 @@ def llama_por_cara(im):
 def personajes():
     from rembg import remove, new_session
     ses = new_session("isnet-general-use")
+    alas = new_session("isnet-anime")   # the default model erases the harpies' dark wings
     sal = DIR / "personajes"; sal.mkdir(parents=True, exist_ok=True)
     for n, (f, lado_f) in PJ.items():
         im = Image.open(ORI / f"{f}.png").convert("RGB")
         if n == "velina":
             im = llama_por_cara(im).convert("RGB")
-        a = np.array(remove(im, session=ses, post_process_mask=True))
+        a = np.array(remove(im, session=alas if n in ("graznilda", "chirra", "pluma") else ses, post_process_mask=True))
         _, lab, st, _ = cv2.connectedComponentsWithStats((a[..., 3] > 128).astype(np.uint8))
         grande = 1 + np.argmax(st[1:, cv2.CC_STAT_AREA])
         cerca = cv2.dilate((lab == grande).astype(np.uint8), np.ones((15, 15), np.uint8))
@@ -59,9 +61,15 @@ def personajes():
             fig = Image.fromarray(b.astype(np.uint8))
         ys, xs = np.nonzero(np.array(fig)[..., 3] > 10)
         fig = fig.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))
+        if n == "graznilda":   # patch of background (and a tiny bird) left between wing and head
+            z = [(125, 160), (235, 185), (365, 310), (325, 350), (290, 385), (255, 395), (270, 450), (300, 505), (250, 535), (190, 470), (165, 360), (130, 250)]
+            alfa = fig.getchannel("A"); ImageDraw.Draw(alfa).polygon([(102 + x / 3, 82 + y / 3) for x, y in z], fill=0); fig.putalpha(alfa)
         fig.save(sal / f"{n}.png", optimize=True)
         al = np.array(fig)[..., 3] > 10; h, w = al.shape
-        if lado_f:
+        if isinstance(lado_f, tuple):
+            cx, cy, f_lado = lado_f
+            lado = int(f_lado * h); x0, y0 = int(cx * w) - lado // 2, int(cy * h) - lado // 2
+        elif lado_f:
             lado = int(lado_f * h); top = al[: max(1, int(lado * .9))]
             x0, y0 = int(np.mean(np.nonzero(top)[1])) - lado // 2, 0
         else:

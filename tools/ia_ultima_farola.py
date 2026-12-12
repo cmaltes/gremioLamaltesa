@@ -72,6 +72,13 @@ FUERA = {"pinzarrota": "spider, insect, humanoid, standing upright, face, mouth,
          "pluma": "bikini, cleavage, breasts, bare skin, naked, sexy, young woman, beautiful, ",
          "candelilla": "demon, dragon, horns, fur, black body, cute, "}
 
+# Cuarta tanda: las tres hermanas a juego (receta de la Pluma buena), con cara de codiciosas
+ARPIA = "ugly old harpy bird monster, body covered in ragged {} feathers, wrinkled witch face, hooked nose, greedy sly grin, squinting eyes, big open wings, bird claws, dark storybook illustration, full body, "
+AJUSTES["graznilda"] = (ARPIA.format("grey") + C, (61, 63, 64, 81, 82, 83))
+AJUSTES["chirra"] = (ARPIA.format("reddish brown") + C, (61, 63, 64, 81, 82, 83))
+AJUSTES["pluma"] = (ARPIA.format("black") + C, (81, 82, 83, 84, 85, 86))
+FUERA["graznilda"] = FUERA["chirra"] = FUERA["pluma"] = "bikini, cleavage, breasts, bare skin, naked, sexy, young woman, beautiful, friendly smile, "
+
 for g in (ESCENAS, PERSONAJES):
     for n in list(g):
         if n in AJUSTES:
@@ -83,7 +90,7 @@ for grupo, w, h, esc, neg in ((ESCENAS, 768, 432, 0.3, NEG + ", people, person")
         if pedidos and nombre not in pedidos:
             continue
         imagen_ref = Image.open(REF / f"img/{ref}.jpg").convert("RGB") if grupo is ESCENAS else lienzo(REF / f"personajes/{ref}.png", w, h)
-        pipe.set_ip_adapter_scale(0.0 if nombre in ("naufragio", "playa", "pinzarrota", "pluma", "candelilla") else 0.12 if nombre in AJUSTES else esc)
+        pipe.set_ip_adapter_scale(0.0 if nombre in ("naufragio", "playa", "pinzarrota", "graznilda", "chirra", "pluma", "candelilla") else 0.12 if nombre in AJUSTES else esc)
         for s in semillas:
             out = SAL / f"{nombre}-s{s}.png"
             if out.exists():

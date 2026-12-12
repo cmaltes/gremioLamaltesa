@@ -119,7 +119,20 @@ for sexo, tit in (("chico", "chicos"), ("chica", "chicas")) if SLUG == "la-feria
 if SLUG == "la-ultima-farola":   # no caben en una hoja: se reparten
     peq = paginas[0][1]
     paginas = [("Muñecos · La feria y el naufragio (peana 1 casilla)", peq[:11]), ("Muñecos · Puerto Salitre (peana 1 casilla)", peq[11:]), paginas[1]]
+def pieza_mapa(pag, arch, nombre, y_mm, casillas=2):
+    """Ficha plana vista desde arriba para poner sobre el mapa: ocupa casillas×casillas."""
+    d = ImageDraw.Draw(pag); lado = mm(25 * casillas); x, y = mm(10), mm(y_mm + 12)
+    d.text((x, y - mm(5)), f"{nombre} sobre el mapa ({casillas}×{casillas} casillas): recorta el cuadrado.", font=fn(8), fill=(30, 30, 30))
+    im = Image.open(PERS / f"{arch}.png").convert("RGBA"); im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 10 else 0).getbbox())
+    im = ImageOps.contain(im, (lado - mm(1), lado - mm(1)), Image.LANCZOS)
+    d.rectangle((x, y, x + lado - 1, y + lado - 1), fill=(222, 200, 158), outline=(30, 30, 30), width=4)
+    pag.paste(im, (x + (lado - im.width) // 2, y + (lado - im.height) // 2), im)
+    return y + lado
+
 res = [hoja(t, g) for t, g in paginas]
+if SLUG == "la-ultima-farola":
+    pag, alto = res[-1]
+    res[-1] = (pag, pieza_mapa(pag, "pinzarrota", "Pinzarrota", alto / mm(1)))
 imgs = [r[0] for r in res]
 print("hojas:", len(imgs), "alto usado (mm):", [round(r[1] / mm(1)) for r in res])
 imgs[0].save(SAL / f"{SLUG}-munecos.pdf", "PDF", resolution=DPI, save_all=True, append_images=imgs[1:])
