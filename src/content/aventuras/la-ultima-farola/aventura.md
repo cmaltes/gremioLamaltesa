@@ -104,10 +104,11 @@ descargas: []
 
 - **Es la continuación de La Feria del Misterio.** Empieza justo donde terminó: la carta del lodo de Silas y la última farola que se encendió sola.
 - **Nivel de los personajes:** 2. Suben a nivel 3 al abrir el cofre del naufragio (final de la sesión 2).
+- **Botín de La Feria del Misterio:** los héroes conservan su oro y sus objetos. La **Espada Larga +1** y el **Arco Largo +1** suman 1 al golpear y 1 al daño; quien empuñe el **Hacha de Mano de Defensa** tiene +1 a la Defensa. Las pociones curan 5 vidas, como la de la ficha.
 - **Número de jugadores:** 4 (escalado para 3 y 5 en cada combate).
 - **Duración:** tres escenas en dos sesiones de 2-2,5 horas.
   - **Escena 1 · La feria (sesión 1):** las velas, la Emisaria, sus pruebas y la carta que los manda a Puerto Salitre.
-  - **Escena 2 · Puerto Salitre (sesión 2):** comprar provisiones, pociones y armas, y recorrer el pueblo todos juntos hablando con su gente, que les da las pistas: los dos sitios, qué son las arpías y el cangrejo gigante y sus puntos débiles.
+  - **Escena 2 · Puerto Salitre (sesión 2):** comprar provisiones y pociones, mejorar sus armas en la herrería y recorrer el pueblo todos juntos hablando con su gente, que les da las pistas: los dos sitios, qué son las arpías y el cangrejo gigante y sus puntos débiles.
   - **Escena 3 · El naufragio y la playa (sesión 2):** en el barco, las arpías guardan el mapa con el enigma; en la playa, el cangrejo gigante duerme encima del cofre.
 - **Mapas:** para la escena 1 sirve el mapa **La feria maldita** de La Feria del Misterio (la feria vacía). Para el barco, el **mapa del naufragio del kit de inicio** (*Los dragones de la isla de la Tormenta*), con las zonas **C1 a C9** tal como vienen marcadas. El pueblo y la playa basta con dibujarlos en un folio.
 
@@ -344,32 +345,31 @@ Los héroes traen el oro de La Feria del Misterio. Precios en piezas de oro (PO)
 |---|---|---|
 | Raciones para un día | 1 PO | Comer en el viaje |
 | Cuerda (15 m) | 1 PO | Subir al mástil del barco o bajar a la bodega |
-| 3 antorchas | 1 PO | Luz. **Al cangrejo gigante no le gusta la luz fuerte** |
+| 3 antorchas | 1 PO | Luz |
 | Pala | 2 PO | Cavar en la playa (sin pala, cavar cuesta el doble) |
-| Paquete de pescado seco | 1 PO | **Al cangrejo gigante le encanta** |
+| Paquete de pescado seco | 1 PO | Comida que huele muchísimo |
 | Red de pesca | 1 PO | Se lanza (ver abajo) |
 
 **La botica de Doña Ortiga** (pociones)
 
 | Objeto | Precio | Para qué sirve |
 |---|---|---|
-| Poción de curación | 25 PO | Recupera **2d4 + 2 vidas** |
-| Tapones de cera | 1 PO | Quien los lleve puestos **no oye el canto de las arpías** (no hace la salvación), pero tampoco oye a sus amigos |
+| Poción de curación | 10 PO | Recupera **5 vidas** |
+| Tapones de cera | 1 PO | Quien los lleve puestos **no oye nada**: ni ruidos, ni canciones, ni a sus amigos |
 | Sales de despertar | 5 PO | Despierta al instante a un héroe dormido a 0 vidas, que vuelve con 1 vida (un solo uso) |
 | Pomada de algas | 3 PO | Cura **1d4 vidas** y quita el escozor de un pellizco |
 
-**La herrería de Bruno Yunque** (armas)
+**La herrería de Bruno Yunque** (arreglos y trastos útiles)
 
-| Objeto | Precio | Daño |
+Los héroes ya tienen sus armas: aquí las mejoran.
+
+| Objeto | Precio | Para qué sirve |
 |---|---|---|
-| Daga | 2 PO | 1d4 |
-| Lanza | 1 PO | 1d6 |
-| Hacha de mano | 5 PO | 1d6 |
-| Espada corta | 10 PO | 1d6 |
-| Maza | 5 PO | 1d6 |
-| Arco corto + 20 flechas | 26 PO | 1d6 a distancia |
-| Escudo | 10 PO | +2 a la Defensa |
-| Palanca de hierro | 2 PO | **Ventaja para dar la vuelta al cangrejo gigante** (ver «Pinzarrota») |
+| Afilar un arma | 10 PO | **+1 al daño** con esa arma durante toda la aventura |
+| Reforzar la ropa o la armadura | 15 PO | **+1 a la Defensa** durante toda la aventura (una vez por héroe) |
+| Gancho con cuerda | 5 PO | Se lanza y se engancha: trepar **sin tirada** |
+| Palanca de hierro | 2 PO | Para hacer fuerza donde no llegan las manos |
+| Cucharón bruñido | 3 PO | No sirve para cocinar ni para pelear, pero **brilla muchísimo** |
 
 > [!REGLA]
 > **Red de pesca.** Como acción, un héroe lanza la red a un enemigo cercano: Destreza **DC 11**. Si acierta, el enemigo queda **enredado** hasta que gaste su turno en soltarse. Una arpía enredada **no puede volar**; un cangrejo enredado **no puede atacar con las pinzas**. La red se rompe al soltarse.
@@ -379,7 +379,7 @@ Los héroes traen el oro de La Feria del Misterio. Precios en piezas de oro (PO)
 Los héroes van **juntos** a ver a cada persona del pueblo (las tres primeras están en las tiendas y en el muelle; a Lino y a Tomás los encuentran por el camino o si preguntan). En cada visita, **un héroe distinto lleva la voz cantante**: hace las preguntas y, si hace falta, la tirada. Así todos tienen su momento. Al terminar cada conversación, dale a ese jugador la tarjeta con la pista para que el grupo la tenga en la mesa.
 
 > [!DM]
-> Si un héroe se lo gana bien (le invita a algo, le ayuda, le hace reír o tira Carisma (persuasión) **DC 10**), cuéntale también el **secreto** de esa persona. Si hay menos de 5 jugadores, algún héroe lleva la voz cantante dos veces.
+> Cada persona cuenta gratis lo que todo el pueblo sabe. Los **puntos débiles** hay que ganárselos con una tirada, y el **secreto** se consigue tratándola muy bien (invitarla a algo, ayudarla, hacerla reír) o con Carisma (persuasión) **DC 13**. Si hay menos de 5 jugadores, algún héroe lleva la voz cantante dos veces.
 
 #### Tía Marela, la pescadora · los dos sitios
 
@@ -392,20 +392,28 @@ Los héroes van **juntos** a ver a cada persona del pueblo (las tres primeras es
 
 > «En el barco viven **arpías**. ¿Sabéis lo que son? Mitad mujer, mitad pájaro: cara de señora, alas de gaviota grande y garras de águila. Viven en lo alto, en nidos hechos con todo lo que roban. Y cantan. Cantan fatal, os lo juro, pero su canto **es mágico**: el que lo oye se pone a andar hacia ellas como un bobo, bailando, y entonces… ¡zas, las garras!»
 
-- **Pista: puntos débiles de las arpías.**
-  - **Los oídos:** con tapones de cera no te afecta su canto. «Para eso los vendo, ¿eh?»
-  - **Las alas mojadas:** si les tiras agua (un cubo, una ola, un hechizo de agua), no pueden volar hasta su siguiente turno.
-  - **La vanidad:** se creen las mejores cantantes del mundo. Si les dices que cantan bien, se ponen muy contentas. Y les vuelve locas **todo lo que brilla**.
+- **Pista:** en el barco viven arpías y su canto es mágico.
+
+**Preguntar cómo vencerlas** · Carisma (persuasión) o Inteligencia (investigación, curioseando sus frascos y dibujos) **DC 12**
+
+> «A ver, acércate, que esto no se lo cuento a cualquiera. Primero, los **oídos**: con tapones de cera su canto no te hace nada. Segundo, las **alas**: mojadas pesan como mantas y no pueden volar. Y tercero, son **presumidísimas**: les chifla que les digan que cantan bien, y todo lo que brilla las vuelve locas.»
+
+**Si falla:** «Yo solo sé que, desde que hay arpías, vendo muchísimos tapones de cera».
+
 - **Secreto:** «No son malas del todo. Solo son unas presumidas y unas ladronas. Hace poco una de ellas me cambió un frasquito por un botón dorado. Muy educada.»
 
 #### Bruno Yunque, el herrero · el cangrejo gigante
 
 > «En la Playa del Ancla Rota vive un **cangrejo gigante**. Los del pueblo lo llaman **Pinzarrota**, porque una vez le rompió la pinza a una barca. ¡A una barca! Es grande como un carro, con un caparazón más duro que mi yunque. Se pasa el día enterrado en la arena, durmiendo, y solo se le ven los ojos, que salen en unos palitos. Si lo despiertas, pellizca. Y cuando pellizca, no suelta.»
 
-- **Pista: puntos débiles del cangrejo gigante.**
-  - **La barriga:** por arriba es duro como una piedra, pero **la barriga es blanda**. Si consigues darle la vuelta (Fuerza **DC 14**, con palanca con ventaja), queda **patas arriba**: su Defensa baja a **10** y no puede atacar hasta que se dé la vuelta (gasta un turno entero).
-  - **Los ojos:** los tiene en la punta de unos palitos y **no soporta la luz fuerte**. Una antorcha o la Vela-guía cerca de sus ojos: ataca con **desventaja** esa ronda.
-  - **De lado:** solo anda de lado. Quien se pone **delante o detrás** de él es más difícil de pillar.
+- **Pista:** en la playa duerme un cangrejo gigante, duro como un yunque.
+
+**Preguntar por sus puntos débiles** · Carisma (persuasión) o Sabiduría (percepción, mirando la pinza rota que cuelga en la herrería) **DC 12**
+
+> «Por arriba es una piedra, pero la **barriga es blanda**: si le das la vuelta con una buena palanca, se queda pataleando. Los **ojos**, en esos palitos, no soportan la luz fuerte. Y solo anda **de lado**: ponte delante o detrás y le costará pillarte.»
+
+**Si falla:** «Puntos débiles, puntos débiles… Que yo sepa, nadie se ha quedado a mirarlo».
+
 - **Secreto:** «Es un glotón. Le chifla el pescado seco. Con un buen paquete se queda tan contento que se olvida hasta de pellizcar.»
 
 #### Lino, el grumete · el tubo brillante
@@ -425,7 +433,7 @@ Un niño del pueblo, de la edad de los héroes más jóvenes, que lo ve todo des
 - **Secreto:** «Brisa me dijo una vez que llevaba algo en el cofre que no era suyo. Que se lo habían dado para guardarlo. Que nunca, nunca lo destapara. Y él nunca lo destapó.»
 
 > [!DM]
-> Al final de la escena, pregúntales **qué van a hacer primero**. Lo lógico es ir al barco a por el mapa y después a la playa, pero si van directos a la playa, no pasa nada: sin el mapa no sabrán dónde cavar (ver «Si van a la playa sin el mapa»). Pueden dormir en la posada de Puerto Salitre (descanso largo, 1 PO por héroe) y salir al amanecer con la marea baja.
+> Al final de la escena, pregúntales **qué van a hacer primero**. Lo lógico es ir al barco a por el mapa y después a la playa, pero si van directos a la playa, no pasa nada: sin el mapa no sabrán dónde cavar (ver «Si van a la playa sin el mapa»). Pueden dormir en la posada de Puerto Salitre (1 PO por héroe: recuperan todas las vidas y sus poderes) y salir al amanecer con la marea baja.
 
 ---
 
@@ -445,7 +453,7 @@ Pon el **mapa del naufragio del kit**. Las zonas son las que trae marcadas (C1 a
 > El barco está cubierto de algas y percebes. La madera cruje con cada ola. Huele a sal y a pescado. Arriba, en la cofa, alguien está cantando. Muy mal.
 
 > [!DM]
-> **Lo importante aquí es el tubo del mapa**, que está en el nido de Graznilda, en la cofa. El **diario del capitán** (C4) explica el mapa y la cerradura del cofre. El resto de zonas son opcionales: úsalas si sobra tiempo o si los niños quieren explorar.
+> **Lo importante aquí es el tubo del mapa**, que está en el nido de Graznilda, en la cofa. El **diario del capitán** (C4) explica el mapa y la cerradura del cofre. El resto de zonas son opcionales: úsalas si sobra tiempo o si los niños quieren explorar. **Si vais justos de tiempo,** jugad solo C1, C3 y C4.
 
 #### C1 · Cubierta principal: las arpías
 
@@ -499,6 +507,8 @@ Mientras uno distrae a Graznilda (cantando con ella, por ejemplo), otro sube por
 | **Volar** | Pueden alejarse volando sin que las ataquen. |
 
 > [!REGLA]
+> **Si no los averiguaron en el pueblo,** un héroe puede gastar su acción en observar: Sabiduría (percepción) **DC 12** y le dices un punto débil.
+>
 > **Puntos débiles** (los de Doña Ortiga): tapones de cera contra el canto; agua sobre las alas, y no vuelan hasta su siguiente turno; red de pesca, y no vuelan hasta soltarse.
 >
 > **Huyen, no mueren.** A 0 vidas, una arpía sale volando, chillando y soltando plumas. Si cae Graznilda, sus hermanas huyen con ella y **el tubo se queda en el nido**.
@@ -528,7 +538,7 @@ Mientras uno distrae a Graznilda (cantando con ella, por ejemplo), otro sube por
 
 **Examinar el Diario del capitán** · Inteligencia (investigación) **DC 10**
 
-> Casi todas las páginas están borrosas por el agua, pero la última se lee bien: «He enterrado el cofre en la playa, donde dice el mapa. El cofre no tiene llave: se abre con un día entero de sol, desde que nace hasta que se va a dormir. Lo que lleva envuelto en el velo no es mío. No lo destapé nunca.»
+> Casi todas las páginas están borrosas por el agua, pero la última se lee bien: «He enterrado el cofre en la playa, donde dice el mapa. El cofre no tiene llave: se abre recorriendo un día entero: donde nace el sol, donde está más alto, donde se va a dormir y, al final, donde brilla la primera estrella. Lo que lleva envuelto en el velo no es mío. No lo destapé nunca.»
 
 **Si falla:** solo se lee «… enterrado en la playa…» y «… un día entero de sol…».
 
@@ -639,6 +649,8 @@ Opciones (los puntos débiles del herrero):
 | **Pescado seco** | Si en pleno combate alguien le lanza el pescado seco (acción), deja de luchar y se va a comer. |
 
 > [!REGLA]
+> **Si no los averiguaron en el pueblo,** un héroe puede gastar su acción en observar: Sabiduría (percepción) **DC 12** y le dices un punto débil.
+>
 > **Puntos débiles** (los de Bruno Yunque):
 > - **Darle la vuelta:** como acción, Fuerza (atletismo) **DC 14** (con palanca, ventaja; si ayudan dos héroes a la vez, ventaja también). Queda **patas arriba**: Defensa **10** y no ataca hasta que gaste un turno entero en darse la vuelta.
 > - **Luz en los ojos:** una antorcha o la Vela-guía al lado, y ataca con **desventaja** esa ronda.
@@ -699,12 +711,3 @@ Los héroes deciden qué hacer con el objeto del velo:
 
 > [!DM]
 > Pregunta qué parte les ha gustado más y qué personaje querrían volver a ver. Las próximas partidas se cuelgan en **gremio.lamaltesa.dev**.
-
-## Pendiente (material)
-
-- Portada (`portada.jpg`) y retratos de Velina, Graznilda, Pinzarrota y la gente de Puerto Salitre.
-- Carta de la Dama imprimible (con el sello de velo).
-- Tarjetas de pistas personales (una por persona del pueblo, con pista y secreto) y lista de precios de las tres tiendas.
-- Mapa del capitán imprimible: la playa, el poema, la rosa de los vientos con los cuatro soles y los dos mensajes en números.
-- Hoja de la playa para el folio (ancla, roca-tortuga y palmera) y cartas de objeto: Vela-guía, Ojo de Polilla, Brújula de la Rosa, Diario del capitán, tapones de cera, red, palanca, pescado seco y el paquete del velo.
-- Música por escena: colina de noche, puerto de pescadores, barco que cruje y playa con gaviotas.
