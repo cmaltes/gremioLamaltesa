@@ -63,6 +63,15 @@ AJUSTES = {
     "naufragio": ("abandoned shipwreck skeleton on a reef, broken rotten wooden hull with exposed ribs, one snapped mast, no sails, seaweed and barnacles, low tide, " + E, (31, 32, 33, 34)),
     "playa": ("close view of a huge rusty iron anchor stuck in the sand of an empty beach, one bent palm tree, a round boulder, calm sea, " + E, (21, 22, 23, 24)),
 }
+# Tercera tanda (revisión de Fernando): cangrejo nada humanoide, Pluma con aspecto de arpía, candelillas que den guerra.
+AJUSTES["pinzarrota"] = ("giant crab, broad orange brown carapace with barnacles, two huge pincers in front, front view, detailed digital painting, plain light grey background", (61, 62, 63, 64, 65, 66))
+AJUSTES["pluma"] = ("ugly old harpy bird monster, body fully covered in ragged brown feathers up to the neck, wrinkled witch face, hooked nose, evil grin, big wings, bird claws, dark storybook illustration, full body, " + C, (61, 62, 63, 64, 65, 66))
+AJUSTES["candelilla"] = ("evil living candle, cylinder of melting white wax with an angry face, sharp teeth, two thin wax arms, big flame on top, storybook illustration, " + C, (61, 62, 63, 64, 65, 66))
+# Lo que se excluye además, por personaje
+FUERA = {"pinzarrota": "spider, insect, humanoid, standing upright, face, mouth, ",
+         "pluma": "bikini, cleavage, breasts, bare skin, naked, sexy, young woman, beautiful, ",
+         "candelilla": "demon, dragon, horns, fur, black body, cute, "}
+
 for g in (ESCENAS, PERSONAJES):
     for n in list(g):
         if n in AJUSTES:
@@ -74,12 +83,12 @@ for grupo, w, h, esc, neg in ((ESCENAS, 768, 432, 0.3, NEG + ", people, person")
         if pedidos and nombre not in pedidos:
             continue
         imagen_ref = Image.open(REF / f"img/{ref}.jpg").convert("RGB") if grupo is ESCENAS else lienzo(REF / f"personajes/{ref}.png", w, h)
-        pipe.set_ip_adapter_scale(0.0 if nombre in ("naufragio", "playa") else 0.12 if nombre in AJUSTES else esc)
+        pipe.set_ip_adapter_scale(0.0 if nombre in ("naufragio", "playa", "pinzarrota", "pluma", "candelilla") else 0.12 if nombre in AJUSTES else esc)
         for s in semillas:
             out = SAL / f"{nombre}-s{s}.png"
             if out.exists():
                 continue
-            pipe(prompt=prompt, negative_prompt=neg, ip_adapter_image=imagen_ref, width=w, height=h, num_inference_steps=26, guidance_scale=6.5,
+            pipe(prompt=prompt, negative_prompt=FUERA.get(nombre, "") + neg, ip_adapter_image=imagen_ref, width=w, height=h, num_inference_steps=26, guidance_scale=6.5,
                  generator=torch.Generator("cpu").manual_seed(s)).images[0].save(out)
             print("OK", out.name, flush=True)
 print("FIN", flush=True)

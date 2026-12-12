@@ -10,8 +10,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 ORI = RAIZ / "_originales/farola"
 DIR = RAIZ / "public/aventuras/la-ultima-farola"
 # nombre: (imagen elegida, retrato: lado como fracción del alto; None = figura entera)
-PJ = {"velina": ("velina-s13", .36), "graznilda": ("chirra-s12", .40), "chirra": ("chirra-s11", .40), "pluma": ("pluma-s12", .38),
-      "pinzarrota": ("pinzarrota-s13", None), "candelilla": ("candelilla-s13", .55), "cirio-mayor": ("cirio-mayor-s12", None),
+PJ = {"velina": ("velina-s13", .36), "graznilda": ("chirra-s12", .40), "chirra": ("chirra-s11", .40), "pluma": ("pluma-s61", .36),
+      "pinzarrota": ("pinzarrota-s61", None), "candelilla": ("candelilla-s63", None), "cirio-mayor": ("cirio-mayor-s12", None),
       "marinero-niebla": ("marinero-niebla-s2", .34), "marela": ("marela-s1", .30), "ortiga": ("ortiga-s2", .32), "bruno": ("bruno-s2", .32),
       "lino": ("lino-s1", .34), "tomas": ("tomas-s2", .32)}
 ESC = {"colina": "colina-s11", "puerto": "puerto-s2", "naufragio": "naufragio-s34", "playa": "playa-s21"}
