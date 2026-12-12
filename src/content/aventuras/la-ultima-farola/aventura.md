@@ -223,7 +223,7 @@ descargas:
   - titulo: Pantalla del master
     archivo: /aventuras/la-ultima-farola/descargas/la-ultima-farola-pantalla-master.pdf
     tipo: pdf
-    descripcion: "6 hojas A4 verticales con letra grande."
+    descripcion: "7 hojas A4 verticales con letra grande."
   - titulo: Fichas de héroe · chico
     archivo: /descargas/fichas-de-heroe-chico.pdf
     tipo: pdf
