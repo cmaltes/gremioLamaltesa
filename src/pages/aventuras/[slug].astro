@@ -188,7 +188,7 @@ const mini = (r: { archivo: string; miniatura?: string }) => r.miniatura ?? r.ar
       </>}
       {d.musica.length > 0 && <>
         <h3>🎵 Música</h3>
-        <p class="meta">la letra de la canción cuenta la trama: ¡no la leas a los jugadores antes de tiempo!</p>
+        {d.musica.some((m) => m.letra) && <p class="meta">la letra de la canción cuenta la trama: ¡no la leas a los jugadores antes de tiempo!</p>}
         {d.musica.map((m) => (
         <div class="pista">
           <div class="pista-cab">

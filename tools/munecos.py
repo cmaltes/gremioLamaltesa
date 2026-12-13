@@ -23,6 +23,15 @@ MUNECOS = [
     ("zash-malvado", "Zash (mala)", 32, 1, ENEMIGO), ("mizzen-malvado", "Mizzen (malo)", 36, 1, ENEMIGO),
     ("aerion", "Aerion", 42, 1, ALIADO), ("fliflas", "Fliflas", 42, 1, ALIADO), ("guiverno", "Guiverno", 62, 2, ALIADO),
 ]
+if SLUG == "la-ultima-farola":
+    MUNECOS = [
+        ("velina", "Velina", 46, 1, ALIADO), ("graznilda", "Graznilda", 40, 1, ENEMIGO), ("chirra", "Chirra", 34, 1, ENEMIGO), ("pluma", "Pluma", 34, 1, ENEMIGO),
+        *[("candelilla", f"Candelilla {i}", 26, 1, ENEMIGO) for i in range(1, 6)],
+        ("marinero-niebla", "Marinero 1", 40, 1, ENEMIGO), ("marinero-niebla", "Marinero 2", 40, 1, ENEMIGO),
+        ("marela", "Tía Marela", 40, 1, ALIADO), ("ortiga", "Doña Ortiga", 40, 1, ALIADO), ("bruno", "Bruno", 44, 1, ALIADO),
+        ("lino", "Lino", 32, 1, ALIADO), ("tomas", "Tomás", 40, 1, ALIADO),
+        ("cirio-mayor", "Cirio Mayor", 62, 2, ENEMIGO), ("pinzarrota", "Pinzarrota", 52, 2, ENEMIGO),
+    ]
 FUENTE = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 fn = lambda pt: ImageFont.truetype(FUENTE, round(pt * DPI / 72))
 GRIS = (120, 120, 120)
@@ -104,17 +113,34 @@ MALOS = [m for m in MUNECOS if m[0].endswith("-malvado")]   # versiones corrompi
 BUENOS = [m for m in MUNECOS if m not in MALOS]
 paginas = [("Muñecos · Pequeños y medianos (peana 1 casilla)", [m for m in BUENOS if m[3] == 1]),
            ("Muñecos · Grandes (peana 2 casillas)", [m for m in BUENOS if m[3] == 2])]
-for sexo, tit in (("chico", "chicos"), ("chica", "chicas")):
+for sexo, tit in (("chico", "chicos"), ("chica", "chicas")) if SLUG == "la-feria-del-misterio" else ():
     h = heroes(sexo)
     if h: paginas.append((f"Muñecos · Héroes jugadores, {tit} (peana 1 casilla)", h))
+if SLUG == "la-ultima-farola":   # no caben en una hoja: se reparten
+    peq = paginas[0][1]
+    paginas = [("Muñecos · La feria y el naufragio (peana 1 casilla)", peq[:11]), ("Muñecos · Puerto Salitre (peana 1 casilla)", peq[11:]), paginas[1]]
+def pieza_mapa(pag, arch, nombre, y_mm, casillas=2):
+    """Ficha plana vista desde arriba para poner sobre el mapa: ocupa casillas×casillas."""
+    d = ImageDraw.Draw(pag); lado = mm(25 * casillas); x, y = mm(10), mm(y_mm + 12)
+    d.text((x, y - mm(5)), f"{nombre} sobre el mapa ({casillas}×{casillas} casillas): recorta el cuadrado.", font=fn(8), fill=(30, 30, 30))
+    im = Image.open(PERS / f"{arch}.png").convert("RGBA"); im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 10 else 0).getbbox())
+    im = ImageOps.contain(im, (lado - mm(1), lado - mm(1)), Image.LANCZOS)
+    d.rectangle((x, y, x + lado - 1, y + lado - 1), fill=(222, 200, 158), outline=(30, 30, 30), width=4)
+    pag.paste(im, (x + (lado - im.width) // 2, y + (lado - im.height) // 2), im)
+    return y + lado
+
 res = [hoja(t, g) for t, g in paginas]
+if SLUG == "la-ultima-farola":
+    pag, alto = res[-1]
+    res[-1] = (pag, pieza_mapa(pag, "pinzarrota", "Pinzarrota", alto / mm(1)))
 imgs = [r[0] for r in res]
 print("hojas:", len(imgs), "alto usado (mm):", [round(r[1] / mm(1)) for r in res])
 imgs[0].save(SAL / f"{SLUG}-munecos.pdf", "PDF", resolution=DPI, save_all=True, append_images=imgs[1:])
 for i, p in enumerate(imgs, 1):
     p.save(SAL / f"{SLUG}-munecos-{i}.png", dpi=(DPI, DPI), optimize=True)
-hm, _ = hoja("Muñecos · Versiones corrompidas (peana 1 casilla)", MALOS)
-hm.save(SAL / f"{SLUG}-munecos-malvados.png", dpi=(DPI, DPI), optimize=True)
-hm.save(SAL / f"{SLUG}-munecos-malvados.pdf", "PDF", resolution=DPI)
-mm_ = hm.copy(); mm_.thumbnail((700, 990)); mm_.save(SAL / f"{SLUG}-munecos-malvados-min.jpg", quality=85)
+if MALOS:
+    hm, _ = hoja("Muñecos · Versiones corrompidas (peana 1 casilla)", MALOS)
+    hm.save(SAL / f"{SLUG}-munecos-malvados.png", dpi=(DPI, DPI), optimize=True)
+    hm.save(SAL / f"{SLUG}-munecos-malvados.pdf", "PDF", resolution=DPI)
+    mm_ = hm.copy(); mm_.thumbnail((700, 990)); mm_.save(SAL / f"{SLUG}-munecos-malvados-min.jpg", quality=85)
 m = imgs[0].copy(); m.thumbnail((700, 990)); m.save(SAL / f"{SLUG}-munecos-min.jpg", quality=85)
