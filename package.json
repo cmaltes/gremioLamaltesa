@@ -11,11 +11,15 @@
     "nueva": "node scripts/nueva-aventura.mjs"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.23.4"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^5.18.2",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.4.14",
     "unist-util-visit": "^5.2.0"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }

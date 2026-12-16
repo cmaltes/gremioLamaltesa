@@ -17,7 +17,7 @@ Forma parte de [lamaltesa.dev](https://lamaltesa.dev).
 
 ## Desarrollo
 
-Requiere Node 20 o superior.
+Requiere Node 22.23.4 o superior.
 
 ```bash
 npm install
